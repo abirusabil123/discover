@@ -79,7 +79,7 @@ const STATIC = {
                 "#positive",
                 "#learning"
             ],
-            "views": 94,
+            "views": 96,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -208,7 +208,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 174,
+            "views": 175,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -255,7 +255,7 @@ const STATIC = {
                 "#daily",
                 "#daily-desktop"
             ],
-            "views": 201,
+            "views": 204,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 3,
@@ -728,7 +728,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 210,
+            "views": 214,
             "likesMobile": 2,
             "dislikesMobile": 1000,
             "likesDesktop": 1,
@@ -758,10 +758,10 @@ const STATIC = {
                 "#daily",
                 "#news"
             ],
-            "views": 202,
+            "views": 208,
             "likesMobile": 4,
             "dislikesMobile": 0,
-            "likesDesktop": 1,
+            "likesDesktop": 2,
             "dislikesDesktop": 0
         },
         {
@@ -994,7 +994,7 @@ const STATIC = {
                 "#palestine",
                 "#free"
             ],
-            "views": 159,
+            "views": 162,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1010,7 +1010,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 338,
+            "views": 343,
             "likesMobile": 4,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -1039,7 +1039,7 @@ const STATIC = {
                 "#daily",
                 "#social-media"
             ],
-            "views": 56,
+            "views": 61,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1069,7 +1069,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 350,
+            "views": 353,
             "likesMobile": 4,
             "dislikesMobile": 1,
             "likesDesktop": 4,
@@ -1199,7 +1199,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 148,
+            "views": 150,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1382,7 +1382,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 158,
+            "views": 161,
             "likesMobile": 3,
             "dislikesMobile": 1000,
             "likesDesktop": 3,
@@ -1439,7 +1439,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 489,
+            "views": 491,
             "likesMobile": 56,
             "dislikesMobile": 4,
             "likesDesktop": 28,
@@ -1453,7 +1453,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 107,
+            "views": 110,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1496,7 +1496,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 103,
+            "views": 105,
             "likesMobile": 2,
             "dislikesMobile": 1000,
             "likesDesktop": 5,
@@ -1538,7 +1538,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 362,
+            "views": 363,
             "likesMobile": 8,
             "dislikesMobile": 0,
             "likesDesktop": 6,
@@ -1555,7 +1555,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 240,
+            "views": 241,
             "likesMobile": 3,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1672,7 +1672,7 @@ const STATIC = {
                 "#new",
                 "#tech"
             ],
-            "views": 174,
+            "views": 175,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 3,
@@ -1760,7 +1760,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 105,
+            "views": 106,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2017,7 +2017,7 @@ const STATIC = {
                 "#daily-desktop",
                 "#social-media"
             ],
-            "views": 60,
+            "views": 63,
             "likesMobile": 0,
             "dislikesMobile": 1000,
             "likesDesktop": 1,
@@ -2035,7 +2035,7 @@ const STATIC = {
                 "#beautiful",
                 "#daily"
             ],
-            "views": 259,
+            "views": 262,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -2050,7 +2050,7 @@ const STATIC = {
                 "#journalism",
                 "#daily"
             ],
-            "views": 20,
+            "views": 21,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2081,7 +2081,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 303,
+            "views": 310,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2097,7 +2097,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 288,
+            "views": 290,
             "likesMobile": 3,
             "dislikesMobile": 1,
             "likesDesktop": 2,
@@ -2113,10 +2113,10 @@ const STATIC = {
                 "#learning",
                 "#positive"
             ],
-            "views": 35,
+            "views": 37,
             "likesMobile": 0,
             "dislikesMobile": 0,
-            "likesDesktop": 0,
+            "likesDesktop": 1,
             "dislikesDesktop": 0
         },
         {
@@ -2142,11 +2142,11 @@ const STATIC = {
                 "#learning",
                 "#news"
             ],
-            "views": 182,
+            "views": 184,
             "likesMobile": 4,
             "dislikesMobile": 0,
             "likesDesktop": 1,
-            "dislikesDesktop": 0
+            "dislikesDesktop": 1
         },
         {
             "name": "YouTube",
@@ -2157,10 +2157,10 @@ const STATIC = {
                 "#video",
                 "#positive"
             ],
-            "views": 125,
+            "views": 129,
             "likesMobile": 1,
             "dislikesMobile": 0,
-            "likesDesktop": 0,
+            "likesDesktop": 1,
             "dislikesDesktop": 2
         },
         {
@@ -2178,7 +2178,7 @@ const STATIC = {
                 "#regular",
                 "#repeat"
             ],
-            "views": 138,
+            "views": 141,
             "likesMobile": 2,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -2313,7 +2313,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 36,
+            "views": 37,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 2,

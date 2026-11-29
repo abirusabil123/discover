@@ -55,11 +55,9 @@ const voteLimiter = rateLimit({
     status: 429,
     error: 'You are voting too quickly for this link. Please wait a few seconds.'
   },
-  keyGenerator: (req, res, next) => {
-    // Combine IP + link identifier (url)
-    const ip = req.headers['x-forwarded-for']?.split(',')[0]?.trim() ||
-      req.ip || "";
-    const linkUrl = req.query.url || "";
+  keyGenerator: (req) => {
+    const ip = req.ip || req.socket.remoteAddress || '';
+    const linkUrl = req.query.url || '';
     return `${ip}_${linkUrl}`;
   },
   standardHeaders: true,

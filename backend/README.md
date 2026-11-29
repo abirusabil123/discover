@@ -6,8 +6,8 @@ Publicly exposed at https://backenddiscover.duckdns.org:8443 to forward requests
 The full cron setup and sudoers backup are in `./backend/networking`.
 
 ## 🌐 How it works
-- The Node app listens on 0.0.0.0:8090.
-- MySQL listens on 0.0.0.0:3306.
+- The Node app listens on localhost:8090 (loopback only).
+- MySQL listens on localhost:3306 (loopback only).
 - Nginx terminates HTTPS on port 8443 and proxies to http://localhost:8090.
 - Because of network_mode: host, all services share the host network – no Docker bridge, no veth bugs.
 
