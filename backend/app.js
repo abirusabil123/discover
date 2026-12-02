@@ -84,7 +84,7 @@ app.use(express.json());
 app.use(cors({
   origin: [
     'https://discoverall.space',
-    'http://localhost:44631', // Local testing endpoint might not be required.
+    'http://localhost:44631',
     'https://abirusabil123.github.io'
   ]
 }));
