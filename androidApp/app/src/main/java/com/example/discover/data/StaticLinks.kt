@@ -29,7 +29,7 @@ object StaticLinks {
             url = "https://alternativeto.net/",
             description = "AlternativeTo is a crowd-sourced and free site that helps you find better apps and services.",
             tags = listOf("#daily", "#positive", "#learning"),
-            views = 96,
+            views = 97,
             likesMobile = 0,
             dislikesMobile = 0
         ),
@@ -89,7 +89,7 @@ object StaticLinks {
             url = "https://codeforces.com/problemset",
             description = "The top competitive programming platform.",
             tags = listOf("#positive", "#code", "#learning", "#fun", "#poetic", "#daily", "#daily-desktop"),
-            views = 204,
+            views = 205,
             likesMobile = 0,
             dislikesMobile = 0
         ),
@@ -289,7 +289,7 @@ object StaticLinks {
             url = "https://maktoobmedia.com/",
             description = "News website",
             tags = listOf("#positive", "#daily", "#news"),
-            views = 208,
+            views = 209,
             likesMobile = 4,
             dislikesMobile = 0
         ),
@@ -319,7 +319,7 @@ object StaticLinks {
             url = "https://mastodon.social/explore",
             description = "Decentralized social media. Refreshing and suprisingly positive content hinting at a simple feed algorithm.",
             tags = listOf("#positive", "#daily", "#twitteralternative", "#socialmedia"),
-            views = 196,
+            views = 199,
             likesMobile = 0,
             dislikesMobile = 0
         ),
@@ -439,7 +439,7 @@ object StaticLinks {
             url = "https://patatap.com/",
             description = "Turn your keyboard into a sound machine with colorful animations",
             tags = listOf("#positive", "#daily", "#curated", "#sample"),
-            views = 343,
+            views = 346,
             likesMobile = 4,
             dislikesMobile = 0
         ),
@@ -459,7 +459,7 @@ object StaticLinks {
             url = "https://pixelfed.social/web/explore",
             description = "Decentralized photo sharing social media powered by Pixelfed.",
             tags = listOf("#fediverse", "#daily", "#social-media"),
-            views = 61,
+            views = 62,
             likesMobile = 1,
             dislikesMobile = 0
         ),
@@ -469,7 +469,7 @@ object StaticLinks {
             url = "https://pointerpointer.com/",
             description = "Photos of people pointing at your cursor wherever you move it",
             tags = listOf("#positive", "#daily", "#curated", "#sample"),
-            views = 353,
+            views = 354,
             likesMobile = 4,
             dislikesMobile = 1
         ),
@@ -535,11 +535,21 @@ object StaticLinks {
         ),
 
         Link(
+            name = "rumors.fyi",
+            url = "https://rumors.fyi/",
+            description = "Anonymous company rumors website.",
+            tags = listOf("#daily", "#company", "#rumors"),
+            views = 0,
+            likesMobile = 0,
+            dislikesMobile = 0
+        ),
+
+        Link(
             name = "safirnews",
             url = "https://safirnews.in/",
             description = "Indian news website.",
             tags = listOf("#news", "#positive", "#daily"),
-            views = 150,
+            views = 152,
             likesMobile = 1,
             dislikesMobile = 0
         ),
@@ -689,7 +699,7 @@ object StaticLinks {
             url = "https://www.aljazeera.com/",
             description = "International news and current affairs network",
             tags = listOf("#positive", "#daily", "#curated", "#sample"),
-            views = 363,
+            views = 364,
             likesMobile = 8,
             dislikesMobile = 0
         ),
@@ -699,7 +709,7 @@ object StaticLinks {
             url = "https://www.aljazeera.com/#flips-6386599316112",
             description = "Short clips from Aljazeera.",
             tags = listOf("#aljazeera", "#flips", "#learning", "#positive", "#daily"),
-            views = 241,
+            views = 242,
             likesMobile = 3,
             dislikesMobile = 0
         ),
@@ -749,7 +759,7 @@ object StaticLinks {
             url = "https://www.digit.in/",
             description = "Technology magazine.",
             tags = listOf("#positive", "#daily", "#new", "#tech"),
-            views = 175,
+            views = 176,
             likesMobile = 0,
             dislikesMobile = 0
         ),
@@ -959,7 +969,7 @@ object StaticLinks {
             url = "https://www.rekhta.org/tags/famous-shayari/couplets",
             description = "Ponder and it might help clear blockers in the mind.",
             tags = listOf("#positive", "#shayaris", "#cool", "#poetic", "#beautiful", "#daily"),
-            views = 262,
+            views = 264,
             likesMobile = 1,
             dislikesMobile = 0
         ),
@@ -989,7 +999,7 @@ object StaticLinks {
             url = "https://www.teamblind.com/",
             description = "Social media.",
             tags = listOf("#positive", "#daily", "#social", "#media"),
-            views = 310,
+            views = 311,
             likesMobile = 0,
             dislikesMobile = 0
         ),
@@ -1009,7 +1019,7 @@ object StaticLinks {
             url = "https://www.whatismybrowser.com/",
             description = "Find out what websites know about you.",
             tags = listOf("#daily", "#daily-desktop", "#learning", "#positive"),
-            views = 37,
+            views = 38,
             likesMobile = 0,
             dislikesMobile = 0
         ),
@@ -1029,7 +1039,7 @@ object StaticLinks {
             url = "https://www.wsws.org/",
             description = "News site",
             tags = listOf("#positive", "#daily", "#learning", "#news"),
-            views = 184,
+            views = 186,
             likesMobile = 4,
             dislikesMobile = 0
         ),
@@ -1039,7 +1049,7 @@ object StaticLinks {
             url = "https://www.youtube.com/",
             description = "Video sharing social media platform. The main page has a non personalized recommendation algorithm feed which can be activated by moving to shorts and then back to the home page.",
             tags = listOf("#daily", "#video", "#positive"),
-            views = 129,
+            views = 130,
             likesMobile = 1,
             dislikesMobile = 0
         ),
@@ -1049,7 +1059,7 @@ object StaticLinks {
             url = "https://www.youtube.com/feed/subscriptions",
             description = "The subscriptions feed does not have implicit personalized recommendations.",
             tags = listOf("#daily", "#daily-desktop", "#positive", "#video", "#social", "#good", "#dynamic", "#regular", "#repeat"),
-            views = 141,
+            views = 142,
             likesMobile = 2,
             dislikesMobile = 0
         ),
@@ -1139,7 +1149,7 @@ object StaticLinks {
             url = "https://www.youtube.com/watch?v=v2gx24YqI68",
             description = "2 Rakat Complete Salah for Jumma with English translation.",
             tags = listOf("#positive", "#daily"),
-            views = 37,
+            views = 38,
             likesMobile = 0,
             dislikesMobile = 0
         ),

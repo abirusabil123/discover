@@ -85,7 +85,7 @@
       "#positive",
       "#learning"
     ],
-    "views": 96,
+    "views": 97,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -290,7 +290,7 @@
       "#daily",
       "#daily-desktop"
     ],
-    "views": 204,
+    "views": 205,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 3,
@@ -893,7 +893,7 @@
       "#daily",
       "#news"
     ],
-    "views": 208,
+    "views": 209,
     "likesMobile": 4,
     "dislikesMobile": 0,
     "likesDesktop": 2,
@@ -954,7 +954,7 @@
       "#twitteralternative",
       "#socialmedia"
     ],
-    "views": 196,
+    "views": 199,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -1196,7 +1196,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 343,
+    "views": 346,
     "likesMobile": 4,
     "dislikesMobile": 0,
     "likesDesktop": 4,
@@ -1227,7 +1227,7 @@
       "#daily",
       "#social-media"
     ],
-    "views": 61,
+    "views": 62,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 2,
@@ -1259,7 +1259,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 353,
+    "views": 354,
     "likesMobile": 4,
     "dislikesMobile": 1,
     "likesDesktop": 4,
@@ -1390,6 +1390,22 @@
     "reviewStatus": 1
   },
   {
+    "url": "https://rumors.fyi/",
+    "name": "rumors.fyi",
+    "description": "Anonymous company rumors website.",
+    "tags": [
+      "#daily",
+      "#company",
+      "#rumors"
+    ],
+    "views": 0,
+    "likesMobile": 0,
+    "dislikesMobile": 0,
+    "likesDesktop": 0,
+    "dislikesDesktop": 0,
+    "reviewStatus": 1
+  },
+  {
     "url": "https://safirnews.in/",
     "name": "safirnews",
     "description": "Indian news website.",
@@ -1398,7 +1414,7 @@
       "#positive",
       "#daily"
     ],
-    "views": 150,
+    "views": 152,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -1791,7 +1807,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 363,
+    "views": 364,
     "likesMobile": 8,
     "dislikesMobile": 0,
     "likesDesktop": 6,
@@ -1809,7 +1825,7 @@
       "#positive",
       "#daily"
     ],
-    "views": 241,
+    "views": 242,
     "likesMobile": 3,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -1934,7 +1950,7 @@
       "#new",
       "#tech"
     ],
-    "views": 175,
+    "views": 176,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 3,
@@ -2384,7 +2400,7 @@
       "#daily-desktop",
       "#social-media"
     ],
-    "views": 63,
+    "views": 64,
     "likesMobile": 0,
     "dislikesMobile": 1000,
     "likesDesktop": 1,
@@ -2403,7 +2419,7 @@
       "#beautiful",
       "#daily"
     ],
-    "views": 262,
+    "views": 264,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 4,
@@ -2452,7 +2468,7 @@
       "#social",
       "#media"
     ],
-    "views": 310,
+    "views": 311,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2486,7 +2502,7 @@
       "#learning",
       "#positive"
     ],
-    "views": 37,
+    "views": 38,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2517,7 +2533,7 @@
       "#learning",
       "#news"
     ],
-    "views": 184,
+    "views": 186,
     "likesMobile": 4,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2533,7 +2549,7 @@
       "#video",
       "#positive"
     ],
-    "views": 129,
+    "views": 130,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2555,7 +2571,7 @@
       "#regular",
       "#repeat"
     ],
-    "views": 141,
+    "views": 142,
     "likesMobile": 2,
     "dislikesMobile": 0,
     "likesDesktop": 4,
@@ -2699,7 +2715,7 @@
       "#positive",
       "#daily"
     ],
-    "views": 37,
+    "views": 38,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 2,

@@ -79,7 +79,7 @@ const STATIC = {
                 "#positive",
                 "#learning"
             ],
-            "views": 96,
+            "views": 97,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -255,7 +255,7 @@ const STATIC = {
                 "#daily",
                 "#daily-desktop"
             ],
-            "views": 204,
+            "views": 205,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 3,
@@ -758,7 +758,7 @@ const STATIC = {
                 "#daily",
                 "#news"
             ],
-            "views": 208,
+            "views": 209,
             "likesMobile": 4,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -815,7 +815,7 @@ const STATIC = {
                 "#twitteralternative",
                 "#socialmedia"
             ],
-            "views": 196,
+            "views": 199,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1010,7 +1010,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 343,
+            "views": 346,
             "likesMobile": 4,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -1039,7 +1039,7 @@ const STATIC = {
                 "#daily",
                 "#social-media"
             ],
-            "views": 61,
+            "views": 62,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1069,7 +1069,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 353,
+            "views": 354,
             "likesMobile": 4,
             "dislikesMobile": 1,
             "likesDesktop": 4,
@@ -1191,6 +1191,21 @@ const STATIC = {
             "dislikesDesktop": 0
         },
         {
+            "name": "rumors.fyi",
+            "url": "https://rumors.fyi/",
+            "description": "Anonymous company rumors website.",
+            "tags": [
+                "#daily",
+                "#company",
+                "#rumors"
+            ],
+            "views": 0,
+            "likesMobile": 0,
+            "dislikesMobile": 0,
+            "likesDesktop": 0,
+            "dislikesDesktop": 0
+        },
+        {
             "name": "safirnews",
             "url": "https://safirnews.in/",
             "description": "Indian news website.",
@@ -1199,7 +1214,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 150,
+            "views": 152,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1538,7 +1553,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 363,
+            "views": 364,
             "likesMobile": 8,
             "dislikesMobile": 0,
             "likesDesktop": 6,
@@ -1555,7 +1570,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 241,
+            "views": 242,
             "likesMobile": 3,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1672,7 +1687,7 @@ const STATIC = {
                 "#new",
                 "#tech"
             ],
-            "views": 175,
+            "views": 176,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 3,
@@ -2017,7 +2032,7 @@ const STATIC = {
                 "#daily-desktop",
                 "#social-media"
             ],
-            "views": 63,
+            "views": 64,
             "likesMobile": 0,
             "dislikesMobile": 1000,
             "likesDesktop": 1,
@@ -2035,7 +2050,7 @@ const STATIC = {
                 "#beautiful",
                 "#daily"
             ],
-            "views": 262,
+            "views": 264,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -2081,7 +2096,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 310,
+            "views": 311,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2113,7 +2128,7 @@ const STATIC = {
                 "#learning",
                 "#positive"
             ],
-            "views": 37,
+            "views": 38,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2142,7 +2157,7 @@ const STATIC = {
                 "#learning",
                 "#news"
             ],
-            "views": 184,
+            "views": 186,
             "likesMobile": 4,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2157,7 +2172,7 @@ const STATIC = {
                 "#video",
                 "#positive"
             ],
-            "views": 129,
+            "views": 130,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2178,7 +2193,7 @@ const STATIC = {
                 "#regular",
                 "#repeat"
             ],
-            "views": 141,
+            "views": 142,
             "likesMobile": 2,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -2313,7 +2328,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 37,
+            "views": 38,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 2,
