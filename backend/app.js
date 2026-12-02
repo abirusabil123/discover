@@ -83,9 +83,9 @@ app.use(express.json());
 // Cors
 app.use(cors({
   origin: [
-    'https://discoverall.space',
     'http://localhost:44631',
-    'https://abirusabil123.github.io'
+    'https://abirusabil123.github.io',
+    'https://discoverall.space'
   ]
 }));
 
