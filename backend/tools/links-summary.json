@@ -106,7 +106,7 @@
     "byCountry": [
       {
         "country": "",
-        "count": 6266
+        "count": 6270
       },
       {
         "country": "AE",
@@ -264,7 +264,7 @@
     "byMonth": [
       {
         "month": "202612",
-        "count": 23
+        "count": 27
       },
       {
         "month": "202611",
@@ -350,7 +350,7 @@
       },
       {
         "platform": "Linux x86_64",
-        "count": 467
+        "count": 471
       },
       {
         "platform": "Linux x86_64 discover-website",
@@ -428,7 +428,7 @@
       },
       {
         "product": "discoverWebsite",
-        "count": 511
+        "count": 515
       },
       {
         "product": "discoverWebsite ",
@@ -502,7 +502,7 @@
       },
       {
         "origin": "https://discoverall.space",
-        "count": 2670
+        "count": 2674
       },
       {
         "origin": "https://www.linkedin.com/",
@@ -528,7 +528,7 @@
       },
       {
         "path": "/getLinks",
-        "count": 6543
+        "count": 6547
       },
       {
         "path": "/home/abirusabil/Documents/github/abirusabil123.github.io/products.html",
@@ -562,7 +562,7 @@
     "byBotStatus": [
       {
         "status": "Human",
-        "count": 6996
+        "count": 7000
       },
       {
         "status": "Bot",
@@ -624,11 +624,11 @@
       },
       {
         "hour": 13,
-        "count": 562
+        "count": 563
       },
       {
         "hour": 14,
-        "count": 503
+        "count": 506
       },
       {
         "hour": 15,
@@ -678,7 +678,7 @@
       },
       {
         "dow": 2,
-        "count": 1091
+        "count": 1095
       },
       {
         "dow": 3,

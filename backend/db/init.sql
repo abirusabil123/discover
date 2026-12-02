@@ -1128,7 +1128,7 @@ VALUES (
         'https://rumors.fyi/',
         'Anonymous company rumors website.',
         JSON_ARRAY('#daily', '#company', '#rumors'),
-        0,
+        1,
         0,
         0,
         0,

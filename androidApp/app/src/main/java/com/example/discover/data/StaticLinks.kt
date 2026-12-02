@@ -539,7 +539,7 @@ object StaticLinks {
             url = "https://rumors.fyi/",
             description = "Anonymous company rumors website.",
             tags = listOf("#daily", "#company", "#rumors"),
-            views = 0,
+            views = 1,
             likesMobile = 0,
             dislikesMobile = 0
         ),

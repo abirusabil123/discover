@@ -1199,7 +1199,7 @@ const STATIC = {
                 "#company",
                 "#rumors"
             ],
-            "views": 0,
+            "views": 1,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 0,
