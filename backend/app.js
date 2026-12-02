@@ -77,8 +77,8 @@ const pool = mysql.createPool({
 });
 
 // Middleware
-app.use(express.json());
 app.use(apiLimiter);
+app.use(express.json());
 
 // Cors
 app.use(cors({
