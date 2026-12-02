@@ -26,7 +26,6 @@ function getCountryFromRequest(req) {
   const ip2 = req.headers['x-forwarded-for']?.split(',')[0]?.trim() || req.socket.remoteAddress;
   const geo = geoip.lookup(ip1 || ip2);
   const country = geo?.country;
-  console.log(`ip1 ${ip1} ip2 ${ip2} geo ${geo} country ${country}`);
 
   return country;
 }
@@ -194,28 +193,6 @@ app.get('/errors', async (req, res, next) => {
   }
 });
 
-// Mark error as resolved
-app.put('/errors/:id/resolve', async (req, res, next) => {
-  try {
-    const { id } = req.params;
-
-    const [result] = await pool.execute(
-      'UPDATE errors SET resolved = TRUE, resolved_at = CURRENT_TIMESTAMP WHERE id = ?',
-      [id]
-    );
-
-    if (result.affectedRows === 0) {
-      return res.status(404).json({ error: 'Error not found' });
-    }
-
-    res.json({ success: true });
-
-  } catch (error) {
-    console.error('Resolve error error:', error);
-    res.status(500).json({ error: 'Failed to resolve error' });
-  }
-});
-
 // GET visitors analytics
 app.get('/visitors-analytics', async (req, res, next) => {
   try {
@@ -295,14 +272,14 @@ async function logVisitorToDB(country, user_agent, origin, platform, path, produ
 
 // Add GET endpoint for image beacon
 app.get('/api/log-visitor-pixel', async (req, res) => {
-  const { user_agent, origin, platform, path, product } = req.query;
+  const { platform, path, product } = req.query;
 
-  // Log to database (same as before)
-  var tempCountry = getCountryFromRequest(req);
-  var tempIsBot = isbot(user_agent);
-  console.log(`tempIsBot ${tempIsBot}`);
+  const user_agent = req.headers['user-agent'] || "";
+  const origin = req.headers.origin || "";
+  const country = getCountryFromRequest(req) || "";
+  const isBot = isbot(user_agent) || false;
   await logVisitorToDB(
-    tempCountry || "", user_agent || "", origin || "", platform || "", path || "", product || "", tempIsBot || false
+    country, user_agent, origin, platform || "", path || "", product || "", isBot
   );
 
   // Return 1x1 transparent pixel
@@ -317,6 +294,8 @@ app.get('/getLinks', async (req, res, next) => {
 
   const user_agent = req.headers['user-agent'] || "";
   const origin = req.headers.origin || "";
+  const country = getCountryFromRequest(req) || "";
+  const isBot = isbot(user_agent) || false;
 
   // Test delay
   // await new Promise(resolve => setTimeout(resolve, 16000));
@@ -324,17 +303,14 @@ app.get('/getLinks', async (req, res, next) => {
   try {
 
     if (logUser && !reviewStatusEnable) {
-      var tempCountry = getCountryFromRequest(req);
-      var tempIsBot = isbot(user_agent);
-      console.log(`tempIsBot ${tempIsBot}`);
       await logVisitorToDB(
-        tempCountry || "",
-        user_agent || "",
-        origin || "",
+        country,
+        user_agent,
+        origin,
         platform || "",
         '/getLinks',
         product || "",
-        tempIsBot || false
+        isBot
       );
     }
 
@@ -427,26 +403,14 @@ app.post('/incrementView', voteLimiter, async (req, res, next) => {
       case 'likes':
         fieldToUpdate = 'likesMobile = likesMobile + 1';
         break;
-      case 'unlikes':
-        fieldToUpdate = 'likesMobile = likesMobile - 1';
-        break;
       case 'dislikes':
         fieldToUpdate = 'dislikesMobile = dislikesMobile + 1';
-        break;
-      case 'undislikes':
-        fieldToUpdate = 'dislikesMobile = dislikesMobile - 1';
         break;
       case 'likesDesktop':
         fieldToUpdate = 'likesDesktop = likesDesktop + 1';
         break;
-      case 'unlikesDesktop':
-        fieldToUpdate = 'likesDesktop = likesDesktop - 1';
-        break;
       case 'dislikesDesktop':
         fieldToUpdate = 'dislikesDesktop = dislikesDesktop + 1';
-        break;
-      case 'undislikesDesktop':
-        fieldToUpdate = 'dislikesDesktop = dislikesDesktop - 1';
         break;
       default:
         return res.status(400).json({ success: false, error: 'Invalid action type' });
@@ -517,10 +481,10 @@ app.post('/removeLink', voteLimiter, async (req, res, next) => {
 });
 
 // Add new link
-app.post('/addlink', apiLimiter, async (req, res, next) => {
+app.post('/addlink', async (req, res, next) => {
   try {
     // API code
-    let { name, url, description, tags, views, likesMobile, dislikesMobile, likesDesktop, dislikesDesktop } = req.body;
+    let { name, url, description, tags } = req.body;
 
     // Remove all types of newlines (including \r)
     name = name?.replace(/[\r\n]+/g, '') || name;
@@ -574,7 +538,7 @@ app.post('/addlink', apiLimiter, async (req, res, next) => {
     // Insert new link
     const [result] = await pool.execute(
       'INSERT INTO links (name, url, description, tags, views, likesMobile, dislikesMobile, likesDesktop, dislikesDesktop, reviewStatus) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
-      [name, url, description, tags, views || 0, likesMobile || 0, dislikesMobile || 0, likesDesktop || 0, dislikesDesktop || 0, 0]
+      [name, url, description, tags, views || 0, 0, 0, 0, 0, 0]
     );
 
     res.json({
