@@ -538,7 +538,7 @@ app.post('/addlink', async (req, res, next) => {
     // Insert new link
     const [result] = await pool.execute(
       'INSERT INTO links (name, url, description, tags, views, likesMobile, dislikesMobile, likesDesktop, dislikesDesktop, reviewStatus) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
-      [name, url, description, tags, views || 0, 0, 0, 0, 0, 0]
+      [name, url, description, tags, 0, 0, 0, 0, 0, 0]
     );
 
     res.json({

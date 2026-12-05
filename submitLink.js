@@ -47,10 +47,7 @@ async function submitLink(event) {
             name: formData.get('name'),
             url: normalizeUrl(formData.get('url')),
             description: formData.get('description'),
-            tags: selectedTags.length > 0 ? selectedTags : ['user-submitted'],
-            views: 0,
-            likesDesktop: 0,
-            dislikesDesktop: 0
+            tags: selectedTags.length > 0 ? selectedTags : ['user-submitted']
         };
 
         await apiCall('/addlink', {
