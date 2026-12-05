@@ -179,7 +179,7 @@ class ApiService {
         }
 
     suspend fun addLink(linkData: Link): AddLinkResult = withContext(Dispatchers.IO) {
-        val endpointUrl = "$baseUrl/addLink"
+        val endpointUrl = "$baseUrl/addlink"
         Log.d(TAG, "addLink | Attempting to add link to: $endpointUrl with data: $linkData")
 
         Log.d("ApiService", "Incoming JSON: $linkData")
