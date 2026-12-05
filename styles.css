@@ -107,6 +107,7 @@ body {
 .link-description {
     text-align: center;
     word-break: break-word;
+    white-space: pre-wrap;
 }
 
 /* Style for the description text */

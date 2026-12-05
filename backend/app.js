@@ -486,15 +486,12 @@ app.post('/addlink', async (req, res, next) => {
     // API code
     let { name, url, description, tags } = req.body;
 
-    // Remove all types of newlines (including \r)
-    name = name?.replace(/[\r\n]+/g, '') || name;
-    url = url?.replace(/[\r\n]+/g, '') || url;
-    description = description?.replace(/[\r\n]+/g, '') || description;
     const tagsArr = Array.isArray(tags) ? tags : []
     tags = tagsArr
       .map(tag => tag.trim())
       .map(tag => tag.replace(/[\r\n]+/g, '')) // Remove special characters
-      .filter((tag, index, array) => array.indexOf(tag) === index); // Remove duplicates
+      .filter((tag, index, array) => array.indexOf(tag) === index) // Remove duplicates
+      .stringify(tags);
 
     if (!name || !url || !description) {
       return res.status(400).json({ error: 'Name, URL, and description are required' });
