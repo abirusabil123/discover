@@ -23,11 +23,19 @@ const PROJECT_ROOT = path.join(__dirname, '../..');
 
 // --- Helpers ---
 function escapeSQL(str = '') {
-    return str.replace(/'/g, "''");
+    return String(str)
+        .replace(/\\/g, '\\\\')
+        .replace(/'/g, "''");
 }
 
 function escapeKotlin(str = '') {
-    return str.replace(/"/g, '\\"');
+    return String(str)
+        .replace(/\\/g, '\\\\')   // backslash FIRST — every later step depends on this
+        .replace(/"/g, '\\"')    // double quote
+        .replace(/\$/g, '\\$')    // prevent Kotlin template interpolation
+        .replace(/\r/g, '\\r')    // carriage return
+        .replace(/\n/g, '\\n')    // newline ← the bug you hit
+        .replace(/\t/g, '\\t');   // tab
 }
 
 function formatTagsForSQL(tags) {

@@ -37,11 +37,7 @@ object StaticLinks {
         Link(
             name = "Podcast - Life of the Prophet Muhammad pbuh",
             url = "https://antennapod.org/deeplink/subscribe/?url=%68%74%74ps%3A%2F%2Ffeeds.captivate.fm%2Flife-of-the-prophet-muh%2F&title=Life+of+the+Prophet+Muhammad",
-            description = "The most detailed podcast narrating the life and times of the greatest man who ever lived, the Prophet Muhammad (Peace and Blessings of Allah be upon him).
-Narrated by Ahson Syed.
-Alternative links:
-1. https://open.spotify.com/show/3H1oVWZrMwHCvAKO0d9s7i
-2. https://podcasts.apple.com/us/podcast/life-of-the-prophet-muhammad/id1498396103",
+            description = "The most detailed podcast narrating the life and times of the greatest man who ever lived, the Prophet Muhammad (Peace and Blessings of Allah be upon him).\nNarrated by Ahson Syed.\nAlternative links:\n1. https://open.spotify.com/show/3H1oVWZrMwHCvAKO0d9s7i\n2. https://podcasts.apple.com/us/podcast/life-of-the-prophet-muhammad/id1498396103",
             tags = listOf("#podcast"),
             views = 2,
             likesMobile = 0,
