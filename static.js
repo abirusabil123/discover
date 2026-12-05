@@ -79,7 +79,7 @@ const STATIC = {
                 "#positive",
                 "#learning"
             ],
-            "views": 97,
+            "views": 99,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -114,6 +114,19 @@ const STATIC = {
             "dislikesMobile": 1000,
             "likesDesktop": 1,
             "dislikesDesktop": 2
+        },
+        {
+            "name": "Podcast - Life of the Prophet Muhammad pbuh",
+            "url": "https://antennapod.org/deeplink/subscribe/?url=%68%74%74ps%3A%2F%2Ffeeds.captivate.fm%2Flife-of-the-prophet-muh%2F&title=Life+of+the+Prophet+Muhammad",
+            "description": "The most detailed podcast narrating the life and times of the greatest man who ever lived, the Prophet Muhammad (Peace and Blessings of Allah be upon him).\nNarrated by Ahson Syed.\nAlternative links:\n1. https://open.spotify.com/show/3H1oVWZrMwHCvAKO0d9s7i\n2. https://podcasts.apple.com/us/podcast/life-of-the-prophet-muhammad/id1498396103",
+            "tags": [
+                "#podcast"
+            ],
+            "views": 0,
+            "likesMobile": 0,
+            "dislikesMobile": 0,
+            "likesDesktop": 0,
+            "dislikesDesktop": 0
         },
         {
             "name": "draw.io",
@@ -208,7 +221,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 175,
+            "views": 176,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -758,7 +771,7 @@ const STATIC = {
                 "#daily",
                 "#news"
             ],
-            "views": 209,
+            "views": 210,
             "likesMobile": 4,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1199,10 +1212,10 @@ const STATIC = {
                 "#company",
                 "#rumors"
             ],
-            "views": 1,
+            "views": 3,
             "likesMobile": 0,
             "dislikesMobile": 0,
-            "likesDesktop": 0,
+            "likesDesktop": 1,
             "dislikesDesktop": 0
         },
         {
@@ -1454,7 +1467,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 491,
+            "views": 493,
             "likesMobile": 56,
             "dislikesMobile": 4,
             "likesDesktop": 28,
@@ -1468,7 +1481,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 110,
+            "views": 111,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1553,7 +1566,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 364,
+            "views": 365,
             "likesMobile": 8,
             "dislikesMobile": 0,
             "likesDesktop": 6,
@@ -1570,7 +1583,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 242,
+            "views": 243,
             "likesMobile": 3,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1687,7 +1700,7 @@ const STATIC = {
                 "#new",
                 "#tech"
             ],
-            "views": 176,
+            "views": 177,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 3,
@@ -1775,7 +1788,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 106,
+            "views": 108,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2032,7 +2045,7 @@ const STATIC = {
                 "#daily-desktop",
                 "#social-media"
             ],
-            "views": 64,
+            "views": 65,
             "likesMobile": 0,
             "dislikesMobile": 1000,
             "likesDesktop": 1,
@@ -2050,7 +2063,7 @@ const STATIC = {
                 "#beautiful",
                 "#daily"
             ],
-            "views": 264,
+            "views": 265,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -2096,7 +2109,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 311,
+            "views": 313,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2112,7 +2125,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 290,
+            "views": 291,
             "likesMobile": 3,
             "dislikesMobile": 1,
             "likesDesktop": 2,
@@ -2128,7 +2141,7 @@ const STATIC = {
                 "#learning",
                 "#positive"
             ],
-            "views": 38,
+            "views": 39,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2193,7 +2206,7 @@ const STATIC = {
                 "#regular",
                 "#repeat"
             ],
-            "views": 142,
+            "views": 143,
             "likesMobile": 2,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -2328,7 +2341,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 38,
+            "views": 40,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 2,
