@@ -160,10 +160,10 @@ Alternative links:
 1. https://open.spotify.com/show/3H1oVWZrMwHCvAKO0d9s7i
 2. https://podcasts.apple.com/us/podcast/life-of-the-prophet-muhammad/id1498396103',
         JSON_ARRAY('#podcast'),
+        2,
         0,
         0,
-        0,
-        0,
+        1,
         0,
         1
     ),
@@ -1608,9 +1608,9 @@ Alternative links:
         1
     ),
     (
-        'Examples link',
-        'https://www.example.com/',
         'Example link',
+        'https://www.example.com/',
+        'Example link.',
         JSON_ARRAY('#beautiful', '#gorgeous'),
         25,
         0,

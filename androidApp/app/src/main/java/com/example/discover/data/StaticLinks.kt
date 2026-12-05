@@ -43,7 +43,7 @@ Alternative links:
 1. https://open.spotify.com/show/3H1oVWZrMwHCvAKO0d9s7i
 2. https://podcasts.apple.com/us/podcast/life-of-the-prophet-muhammad/id1498396103",
             tags = listOf("#podcast"),
-            views = 0,
+            views = 2,
             likesMobile = 0,
             dislikesMobile = 0
         ),

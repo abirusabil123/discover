@@ -106,7 +106,7 @@
     "byCountry": [
       {
         "country": "",
-        "count": 6281
+        "count": 6283
       },
       {
         "country": "AE",
@@ -264,7 +264,7 @@
     "byMonth": [
       {
         "month": "202612",
-        "count": 44
+        "count": 46
       },
       {
         "month": "202611",
@@ -350,7 +350,7 @@
       },
       {
         "platform": "Linux x86_64",
-        "count": 474
+        "count": 476
       },
       {
         "platform": "Linux x86_64 discover-website",
@@ -428,7 +428,7 @@
       },
       {
         "product": "discoverWebsite",
-        "count": 531
+        "count": 533
       },
       {
         "product": "discoverWebsite ",
@@ -462,7 +462,7 @@
       },
       {
         "origin": "http://localhost:44631",
-        "count": 3186
+        "count": 3187
       },
       {
         "origin": "https://abirusabil123.github.io",
@@ -502,7 +502,7 @@
       },
       {
         "origin": "https://discoverall.space",
-        "count": 2688
+        "count": 2689
       },
       {
         "origin": "https://www.linkedin.com/",
@@ -528,7 +528,7 @@
       },
       {
         "path": "/getLinks",
-        "count": 6564
+        "count": 6566
       },
       {
         "path": "/home/abirusabil/Documents/github/abirusabil123.github.io/products.html",
@@ -562,7 +562,7 @@
     "byBotStatus": [
       {
         "status": "Human",
-        "count": 7015
+        "count": 7017
       },
       {
         "status": "Bot",
@@ -592,7 +592,7 @@
       },
       {
         "hour": 5,
-        "count": 1200
+        "count": 1202
       },
       {
         "hour": 6,
@@ -690,7 +690,7 @@
       },
       {
         "dow": 5,
-        "count": 1208
+        "count": 1210
       },
       {
         "dow": 6,
@@ -699,30 +699,9 @@
     ]
   },
   "errors": {
-    "total": 209,
-    "unresolved": 2,
-    "resolved": 207,
-    "allUnresolvedErrors": [
-      {
-        "id": 208,
-        "timestamp": "2026-12-05T04:37:56.000Z",
-        "source": "backend",
-        "level": "error",
-        "message": "200: views is not defined (POST /addlink)",
-        "user_agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0",
-        "resolved": 0,
-        "resolved_at": null
-      },
-      {
-        "id": 209,
-        "timestamp": "2026-12-05T04:37:56.000Z",
-        "source": "frontend",
-        "level": "error",
-        "message": "views is not definedlogFrontendError@https://discoverall.space/api.js:58:47\nshowModalError@https://discoverall.space/script.js:471:21\nsubmitLink@https://discoverall.space/submitLink.js:75:27\n",
-        "user_agent": "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:159.0) Gecko/20100101 Firefox/159.0",
-        "resolved": 0,
-        "resolved_at": null
-      }
-    ]
+    "total": 211,
+    "unresolved": 0,
+    "resolved": 211,
+    "allUnresolvedErrors": []
   }
 }
