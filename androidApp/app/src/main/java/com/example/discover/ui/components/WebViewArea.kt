@@ -49,8 +49,6 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.example.discover.ui.theme.PrimaryGreen
 import com.example.discover.ui.theme.SurfaceDark
 import com.example.discover.viewmodel.DiscoverViewModel
-import kotlinx.coroutines.delay
-import kotlin.time.Duration.Companion.milliseconds
 
 class MediaExtractor {
     var onExtracted: ((String, String) -> Unit)? = null
@@ -120,31 +118,7 @@ fun WebViewArea(
                 Toast.makeText(context, "No PDF app found." + e.message, Toast.LENGTH_SHORT).show()
             }
         }
-        if (targetUrl == "https://www.youtube.com/") {
-            warmingUpForTarget = true
-            webView.loadUrl("https://m.youtube.com/shorts/")
-
-            // Give YouTube's SPA time to prefetch the home feed in the background.
-            // ~8s is empirically the minimum on Chrome 109 emulator.
-            delay(8000L.milliseconds)
-
-            webView.evaluateJavascript(
-                """(function() {
-            if (location.pathname === '/') return 'already-home';
-            try {
-                history.pushState({}, '', '/');
-                window.dispatchEvent(new PopStateEvent('popstate', { state: {} }));
-                document.dispatchEvent(new CustomEvent('yt-navigate-start'));
-                document.dispatchEvent(new CustomEvent('yt-navigate-finish'));
-                return 'pushed:' + location.pathname;
-            } catch (e) {
-                return 'err:' + e.message;
-            }
-        })();"""
-            ) { result ->
-                android.util.Log.d("YT-WARMUP", "nav result: $result")
-            }
-        } else if (webView.url != targetUrl) {
+        if (webView.url != targetUrl) {
             webView.loadUrl(targetUrl)
         }
     }
@@ -168,7 +142,7 @@ fun WebViewArea(
                     progress = { webViewProgress / 100f },
                     modifier = Modifier.fillMaxWidth(),
                     color = PrimaryGreen,
-                    trackColor = SurfaceDark.copy(alpha = 0.3f)
+                    trackColor = SurfaceDark
                 )
             }
         }
@@ -223,7 +197,8 @@ fun WebViewArea(
                         // Apply read‑only mode if enabled
                         if (viewModel.readOnlyModeEnabled.value) {
                             view?.evaluateJavascript(
-                                """(function() {
+                                """
+(function() {
     function makeReadOnly(root) {
         var inputs = root.querySelectorAll('input, textarea, select');
         for (var i = 0; i < inputs.length; i++) {
@@ -284,108 +259,6 @@ fun WebViewArea(
 })();""", null
                             )
                         }
-                        // Auto-dismiss cookie consent banners (deny preferred, accept as last resort)
-                        view?.evaluateJavascript(
-                            """(function() {
-    if (window.__discoverCookieDenier) return;
-    window.__discoverCookieDenier = true;
-
-    // ── Force-hide intrusive modals ──────────────────────────
-    if (!document.getElementById('__discover_hide_modals')) {
-        var style = document.createElement('style');
-        style.id = '__discover_hide_modals';
-        style.textContent = [
-            '#newsletterModal { display: none !important; }',
-            '.modal-backdrop { display: none !important; }',
-            'body.modal-open { overflow: auto !important; }'
-//            '.modal.show { display: none !important; }', // hide all modals
-        ].join('\n');
-        (document.head || document.documentElement).appendChild(style);
-    }
-
-    // ── Existing cookie/banner logic ─────────────────────────
-    var denySelectors = [
-        '[aria-label*="close" i]',
-        '#onetrust-reject-all-handler',
-        '#CybotCookiebotDialogBodyButtonDecline',
-        '.qc-cmp2-summary-buttons button[mode="secondary"]',
-        '.cmplz-deny',
-        '.cc-deny',
-        '[data-testid="reject-all"]',
-        '[aria-label*="reject" i]',
-        '[aria-label*="decline" i]',
-        '[id*="reject" i]',
-        '[class*="reject" i]'
-    ];
-
-    var acceptSelectors = [
-        '#onetrust-accept-btn-handler',
-        '#CybotCookiebotDialogBodyLevelButtonLevelOptinAllowAll',
-        '.qc-cmp2-summary-buttons button[mode="primary"]',
-        '.cmplz-accept',
-        '.cc-allow',
-        '[data-testid="accept-all"]',
-        '[aria-label*="accept" i]',
-        '[id*="accept" i]'
-    ];
-
-    var denyWords = /^(reject(\s+all)?|decline(\s+all)?|deny(\s+all)?|refuse|disagree|no,?\s*thanks|not\s+now|only\s+necessary(\s+cookies)?|necessary\s+only|essential\s+only|i\s+do\s+not\s+accept)$/i;
-    var acceptWords = /^(accept(\s+all)?|allow(\s+all)?|agree|ok(ay)?|got\s+it|i\s+understand|understood|continue|yes,?\s*i\s*agree)$/i;
-
-    function isVisible(el) {
-        var r = el.getBoundingClientRect();
-        return r.width > 0 && r.height > 0;
-    }
-
-    // Collect all roots: document + every open shadow root (recursively)
-    function collectRoots(root, out) {
-        out.push(root);
-        var walker = document.createTreeWalker(root, NodeFilter.SHOW_ELEMENT, null);
-        while (walker.nextNode()) {
-            var n = walker.currentNode;
-            if (n.shadowRoot) collectRoots(n.shadowRoot, out);
-        }
-    }
-
-    function clickFirst(roots, selectors) {
-        for (var r = 0; r < roots.length; r++) {
-            for (var i = 0; i < selectors.length; i++) {
-                var el = roots[r].querySelector(selectors[i]);
-                if (el && isVisible(el)) { el.click(); return true; }
-            }
-        }
-        return false;
-    }
-
-    function clickByText(roots, re) {
-        for (var r = 0; r < roots.length; r++) {
-            var buttons = roots[r].querySelectorAll('button, a[role="button"], [role="button"]');
-            for (var j = 0; j < buttons.length; j++) {
-                var b = buttons[j];
-                if (!isVisible(b)) continue;
-                var text = (b.innerText || b.textContent || '').trim();
-                if (re.test(text)) { b.click(); return true; }
-            }
-        }
-        return false;
-    }
-
-    function tryClick() {
-        var roots = [];
-        collectRoots(document, roots);
-        if (clickFirst(roots, denySelectors)) return true;
-        if (clickByText(roots, denyWords)) return true;
-        if (clickFirst(roots, acceptSelectors)) return true;
-        if (clickByText(roots, acceptWords)) return true;
-        return false;
-    }
-
-    // Run once now, then again on every DOM mutation (no timeout).
-    tryClick();
-    new MutationObserver(function() { tryClick(); })
-        .observe(document.documentElement, { childList: true, subtree: true });
-})();""", null
-                        )
                     }
 
                     override fun shouldOverrideUrlLoading(
@@ -432,30 +305,29 @@ fun WebViewArea(
 
                     // Try Universal Extraction via JS
                     val script = """
-                        (function() {
-                            var x = $lastTouchX / window.devicePixelRatio;
-                            var y = $lastTouchY / window.devicePixelRatio;
-                            var el = document.elementFromPoint(x, y);
-                            if (!el) return;
-                            
-                            function findMedia(e) {
-                                if (!e) return null;
-                                if (e.tagName === 'IMG') return { url: e.src, type: 'image' };
-                                if (e.tagName === 'VIDEO') return { url: e.src || e.currentSrc, type: 'video' };
-                                if (e.style && e.style.backgroundImage) {
-                                    var bg = e.style.backgroundImage;
-                                    var url = bg.match(/url\(["']?([^"']*)["']?\)/);
-                                    if (url) return { url: url[1], type: 'image' };
-                                }
-                                return findMedia(e.parentElement);
-                            }
-                            
-                            var media = findMedia(el);
-                            if (media && media.url) {
-                                MediaExtractor.onMediaExtracted(media.url, media.type);
-                            }
-                        })();
-                    """.trimIndent()
+(function() {
+    var x = $lastTouchX / window.devicePixelRatio;
+    var y = $lastTouchY / window.devicePixelRatio;
+    var el = document.elementFromPoint(x, y);
+    if (!el) return;
+    
+    function findMedia(e) {
+        if (!e) return null;
+        if (e.tagName === 'IMG') return { url: e.src, type: 'image' };
+        if (e.tagName === 'VIDEO') return { url: e.src || e.currentSrc, type: 'video' };
+        if (e.style && e.style.backgroundImage) {
+            var bg = e.style.backgroundImage;
+            var url = bg.match(/url\(["']?([^"']*)["']?\)/);
+            if (url) return { url: url[1], type: 'image' };
+        }
+        return findMedia(e.parentElement);
+    }
+    
+    var media = findMedia(el);
+    if (media && media.url) {
+        MediaExtractor.onMediaExtracted(media.url, media.type);
+    }
+})();""".trimIndent()
                     view.evaluateJavascript(script, null)
 
                     false
