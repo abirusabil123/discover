@@ -1,10 +1,10 @@
 {
   "metadata": {
     "apiUrl": "https://backenddiscover.duckdns.org:8443",
-    "totalLinks": 178
+    "totalLinks": 177
   },
   "analysis": {
-    "total": 178,
+    "total": 177,
     "filteredMobile": 59,
     "filteredDesktop": 15,
     "blockedMobileUrls": [
@@ -87,16 +87,16 @@
     ],
     "byReason": {},
     "byScore": {
-      "0%": 110,
-      "1-25%": 6,
-      "26-50%": 1,
+      "0%": 108,
+      "1-25%": 5,
+      "26-50%": 2,
       "51-75%": 1,
       "76-79%": 0,
-      "80-100%": 60
+      "80-100%": 61
     },
     "byVoteCount": {
-      "0 votes": 80,
-      "1-3 votes": 24,
+      "0 votes": 78,
+      "1-3 votes": 25,
       "4-10 votes": 12,
       "11-50 votes": 2,
       "50+ votes": 60
@@ -106,7 +106,7 @@
     "byCountry": [
       {
         "country": "",
-        "count": 6285
+        "count": 6303
       },
       {
         "country": "AE",
@@ -174,11 +174,11 @@
       },
       {
         "country": "IE",
-        "count": 2
+        "count": 3
       },
       {
         "country": "IN",
-        "count": 243
+        "count": 249
       },
       {
         "country": "IR",
@@ -254,7 +254,7 @@
       },
       {
         "country": "US",
-        "count": 1297
+        "count": 1299
       },
       {
         "country": "ZA",
@@ -264,7 +264,7 @@
     "byMonth": [
       {
         "month": "202612",
-        "count": 48
+        "count": 75
       },
       {
         "month": "202611",
@@ -302,7 +302,7 @@
       },
       {
         "platform": "Android",
-        "count": 8
+        "count": 23
       },
       {
         "platform": "desktop",
@@ -334,7 +334,7 @@
       },
       {
         "platform": "Linux armv81",
-        "count": 177
+        "count": 181
       },
       {
         "platform": "Linux armv81 discover-website",
@@ -350,7 +350,7 @@
       },
       {
         "platform": "Linux x86_64",
-        "count": 476
+        "count": 483
       },
       {
         "platform": "Linux x86_64 discover-website",
@@ -402,7 +402,7 @@
       },
       {
         "platform": "Win32",
-        "count": 22
+        "count": 23
       },
       {
         "platform": "Win32 discover-website",
@@ -424,11 +424,11 @@
       },
       {
         "product": "discoverAndroid",
-        "count": 8
+        "count": 23
       },
       {
         "product": "discoverWebsite",
-        "count": 533
+        "count": 545
       },
       {
         "product": "discoverWebsite ",
@@ -450,7 +450,7 @@
     "byOrigin": [
       {
         "origin": "",
-        "count": 2625
+        "count": 2640
       },
       {
         "origin": "file://",
@@ -458,7 +458,7 @@
       },
       {
         "origin": "http://discoverall.space",
-        "count": 160
+        "count": 162
       },
       {
         "origin": "http://localhost:44631",
@@ -502,7 +502,7 @@
       },
       {
         "origin": "https://discoverall.space",
-        "count": 2689
+        "count": 2699
       },
       {
         "origin": "https://www.linkedin.com/",
@@ -528,7 +528,7 @@
       },
       {
         "path": "/getLinks",
-        "count": 6568
+        "count": 6595
       },
       {
         "path": "/home/abirusabil/Documents/github/abirusabil123.github.io/products.html",
@@ -562,11 +562,11 @@
     "byBotStatus": [
       {
         "status": "Human",
-        "count": 7017
+        "count": 7026
       },
       {
         "status": "Bot",
-        "count": 1739
+        "count": 1757
       }
     ],
     "byHourOfDay": [
@@ -576,11 +576,11 @@
       },
       {
         "hour": 1,
-        "count": 128
+        "count": 129
       },
       {
         "hour": 2,
-        "count": 119
+        "count": 120
       },
       {
         "hour": 3,
@@ -588,23 +588,23 @@
       },
       {
         "hour": 4,
-        "count": 265
+        "count": 266
       },
       {
         "hour": 5,
-        "count": 1204
+        "count": 1208
       },
       {
         "hour": 6,
-        "count": 572
+        "count": 575
       },
       {
         "hour": 7,
-        "count": 523
+        "count": 527
       },
       {
         "hour": 8,
-        "count": 452
+        "count": 454
       },
       {
         "hour": 9,
@@ -628,19 +628,19 @@
       },
       {
         "hour": 14,
-        "count": 506
+        "count": 511
       },
       {
         "hour": 15,
-        "count": 626
+        "count": 627
       },
       {
         "hour": 16,
-        "count": 646
+        "count": 647
       },
       {
         "hour": 17,
-        "count": 634
+        "count": 638
       },
       {
         "hour": 18,
@@ -670,31 +670,31 @@
     "byDayOfWeek": [
       {
         "dow": 0,
-        "count": 1209
-      },
-      {
-        "dow": 1,
-        "count": 1048
-      },
-      {
-        "dow": 2,
-        "count": 1096
-      },
-      {
-        "dow": 3,
-        "count": 923
-      },
-      {
-        "dow": 4,
-        "count": 679
-      },
-      {
-        "dow": 5,
         "count": 1212
       },
       {
+        "dow": 1,
+        "count": 1050
+      },
+      {
+        "dow": 2,
+        "count": 1100
+      },
+      {
+        "dow": 3,
+        "count": 928
+      },
+      {
+        "dow": 4,
+        "count": 684
+      },
+      {
+        "dow": 5,
+        "count": 1218
+      },
+      {
         "dow": 6,
-        "count": 2589
+        "count": 2591
       }
     ]
   },

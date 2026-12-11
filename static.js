@@ -49,9 +49,9 @@ const STATIC = {
                 "#positive",
                 "#daily",
                 "#optional",
-                "#user-submitted"
+                "#curated"
             ],
-            "views": 189,
+            "views": 191,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 3,
@@ -79,7 +79,7 @@ const STATIC = {
                 "#positive",
                 "#learning"
             ],
-            "views": 99,
+            "views": 102,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -133,7 +133,7 @@ const STATIC = {
             "url": "https://app.diagrams.net/",
             "description": "Diagram making software which includes UML diagrams in software engineering.",
             "tags": [
-                "#user-submitted"
+                "#curated"
             ],
             "views": 15,
             "likesMobile": 0,
@@ -221,7 +221,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 176,
+            "views": 180,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -266,9 +266,9 @@ const STATIC = {
                 "#fun",
                 "#poetic",
                 "#daily",
-                "#daily-desktop"
+                "#no-mobile"
             ],
-            "views": 205,
+            "views": 206,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 3,
@@ -279,7 +279,7 @@ const STATIC = {
             "url": "https://codenames.game/",
             "description": "Group online puzzle game.",
             "tags": [
-                "#user-submitted",
+                "#curated",
                 "#positive"
             ],
             "views": 7,
@@ -332,7 +332,7 @@ const STATIC = {
             "url": "https://crowdparty.app/",
             "description": "Group online trivia game.",
             "tags": [
-                "#user-submitted",
+                "#curated",
                 "#positive"
             ],
             "views": 14,
@@ -361,9 +361,7 @@ const STATIC = {
             "url": "https://developer.android.com/courses",
             "description": "Whether a new developer, just new to Android, or an experienced professional, grow your skills with training created by Google's Android development experts.",
             "tags": [
-                "#daily",
-                "#daily-desktop",
-                "#optional"
+                "#no-mobile"
             ],
             "views": 19,
             "likesMobile": 0,
@@ -461,7 +459,7 @@ const STATIC = {
             "url": "https://github.com/pllk/cphb/",
             "description": "Best competitive programming book.",
             "tags": [
-                "#user-submitted",
+                "#curated",
                 "#positive"
             ],
             "views": 20,
@@ -475,7 +473,7 @@ const STATIC = {
             "url": "https://godbolt.org/",
             "description": "Test different computer programming language compilers.",
             "tags": [
-                "#user-submitted",
+                "#curated",
                 "#positive"
             ],
             "views": 19,
@@ -506,7 +504,7 @@ const STATIC = {
             "description": "Developer blog platform.",
             "tags": [
                 "#positive",
-                "#user-submitted"
+                "#curated"
             ],
             "views": 74,
             "likesMobile": 4,
@@ -536,7 +534,7 @@ const STATIC = {
             "description": "System Design Blogs",
             "tags": [
                 "#positive",
-                "#user-submitted"
+                "#curated"
             ],
             "views": 138,
             "likesMobile": 1,
@@ -549,7 +547,7 @@ const STATIC = {
             "url": "https://hindi-kavita.com/HindiAndherNagriBharatenduHarishchandra.php",
             "description": "Short play on the British rule in India",
             "tags": [
-                "#user-submitted",
+                "#curated",
                 "#positive"
             ],
             "views": 124,
@@ -736,7 +734,7 @@ const STATIC = {
             "description": "Combine elements to discover new objects (e.g., Earth + Fire = Lava)",
             "tags": [
                 "#daily",
-                "#daily-desktop",
+                "#no-mobile",
                 "#positive",
                 "#curated",
                 "#sample"
@@ -771,8 +769,8 @@ const STATIC = {
                 "#daily",
                 "#news"
             ],
-            "views": 210,
-            "likesMobile": 4,
+            "views": 214,
+            "likesMobile": 5,
             "dislikesMobile": 0,
             "likesDesktop": 2,
             "dislikesDesktop": 0
@@ -809,7 +807,7 @@ const STATIC = {
             "url": "https://martinfowler.com/articles/deepseek-papers.html",
             "description": "This article provides an overview of the DeepSeek papers, highlighting three main arcs in this research: a focus on improving cost and memory efficiency, the use of HPC Co-Design to train large models on limited hardware, and the development of emergent reasoning from large-scale reinforcement learning.",
             "tags": [
-                "#user-submitted",
+                "#curated",
                 "#positive"
             ],
             "views": 35,
@@ -828,7 +826,7 @@ const STATIC = {
                 "#twitteralternative",
                 "#socialmedia"
             ],
-            "views": 199,
+            "views": 204,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -854,7 +852,7 @@ const STATIC = {
             "url": "https://namazein.com/fatiha-ka-tarika/",
             "description": "How to do fatiha follow through guide.",
             "tags": [
-                "#user-submitted"
+                "#curated"
             ],
             "views": 102,
             "likesMobile": 2,
@@ -930,7 +928,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 377,
+            "views": 380,
             "likesMobile": 41,
             "dislikesMobile": 4,
             "likesDesktop": 19,
@@ -958,9 +956,7 @@ const STATIC = {
             "url": "https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-fall-2010/pages/syllabus/",
             "description": "Welcome to MIT 6.042! In this course, we'll teach you some mathematics that we think you'll find useful in your study of computer science.",
             "tags": [
-                "#daily",
-                "#daily-desktop",
-                "#optional"
+                "#no-mobile"
             ],
             "views": 25,
             "likesMobile": 0,
@@ -1007,7 +1003,7 @@ const STATIC = {
                 "#palestine",
                 "#free"
             ],
-            "views": 162,
+            "views": 170,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1023,7 +1019,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 346,
+            "views": 352,
             "likesMobile": 4,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -1052,7 +1048,7 @@ const STATIC = {
                 "#daily",
                 "#social-media"
             ],
-            "views": 62,
+            "views": 68,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1077,14 +1073,12 @@ const STATIC = {
             "url": "https://pointerpointer.com/",
             "description": "Photos of people pointing at your cursor wherever you move it",
             "tags": [
-                "#positive",
-                "#daily",
                 "#curated",
                 "#sample"
             ],
-            "views": 354,
+            "views": 360,
             "likesMobile": 4,
-            "dislikesMobile": 1,
+            "dislikesMobile": 2,
             "likesDesktop": 4,
             "dislikesDesktop": 2
         },
@@ -1212,7 +1206,7 @@ const STATIC = {
                 "#company",
                 "#rumors"
             ],
-            "views": 3,
+            "views": 8,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1227,7 +1221,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 152,
+            "views": 157,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1405,7 +1399,7 @@ const STATIC = {
             "description": "Random fun and bizarre links with one click",
             "tags": [
                 "#daily",
-                "#daily-desktop",
+                "#no-mobile",
                 "#positive",
                 "#curated",
                 "#sample"
@@ -1467,7 +1461,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 493,
+            "views": 499,
             "likesMobile": 56,
             "dislikesMobile": 4,
             "likesDesktop": 28,
@@ -1481,7 +1475,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 111,
+            "views": 115,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1519,7 +1513,7 @@ const STATIC = {
             "description": "See the view from someone else's window around the world.",
             "tags": [
                 "#daily",
-                "#daily-desktop",
+                "#no-mobile",
                 "#positive",
                 "#curated",
                 "#sample"
@@ -1566,7 +1560,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 365,
+            "views": 371,
             "likesMobile": 8,
             "dislikesMobile": 0,
             "likesDesktop": 6,
@@ -1583,7 +1577,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 243,
+            "views": 248,
             "likesMobile": 3,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1700,9 +1694,9 @@ const STATIC = {
                 "#new",
                 "#tech"
             ],
-            "views": 177,
+            "views": 181,
             "likesMobile": 0,
-            "dislikesMobile": 0,
+            "dislikesMobile": 1,
             "likesDesktop": 3,
             "dislikesDesktop": 0
         },
@@ -1771,7 +1765,7 @@ const STATIC = {
             "url": "https://www.geeksforgeeks.org/",
             "description": "Computer Science learning platform.",
             "tags": [
-                "#user-submitted",
+                "#curated",
                 "#positive"
             ],
             "views": 98,
@@ -1788,7 +1782,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 108,
+            "views": 114,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1819,8 +1813,8 @@ const STATIC = {
                 "#learning",
                 "#positive",
                 "#daily",
-                "#daily-desktop",
-                "#optional"
+                "#optional",
+                "#no-mobile"
             ],
             "views": 37,
             "likesMobile": 0,
@@ -2042,7 +2036,7 @@ const STATIC = {
             "description": "Online forum which allows read only use on desktop without logging in.",
             "tags": [
                 "#daily",
-                "#daily-desktop",
+                "#no-mobile",
                 "#social-media"
             ],
             "views": 65,
@@ -2063,7 +2057,7 @@ const STATIC = {
                 "#beautiful",
                 "#daily"
             ],
-            "views": 265,
+            "views": 271,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -2078,7 +2072,7 @@ const STATIC = {
                 "#journalism",
                 "#daily"
             ],
-            "views": 21,
+            "views": 28,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2109,7 +2103,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 313,
+            "views": 319,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2125,7 +2119,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 291,
+            "views": 297,
             "likesMobile": 3,
             "dislikesMobile": 1,
             "likesDesktop": 2,
@@ -2137,11 +2131,11 @@ const STATIC = {
             "description": "Find out what websites know about you.",
             "tags": [
                 "#daily",
-                "#daily-desktop",
+                "#no-mobile",
                 "#learning",
                 "#positive"
             ],
-            "views": 39,
+            "views": 40,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2163,14 +2157,12 @@ const STATIC = {
         {
             "name": "World Socialist Web Site",
             "url": "https://www.wsws.org/",
-            "description": "News site",
+            "description": "News site. Treats Socialism as an ideology (lack is the cause and presence is the solution to all problems).",
             "tags": [
-                "#positive",
-                "#daily",
                 "#learning",
                 "#news"
             ],
-            "views": 186,
+            "views": 192,
             "likesMobile": 4,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2185,7 +2177,7 @@ const STATIC = {
                 "#video",
                 "#positive"
             ],
-            "views": 130,
+            "views": 135,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2197,7 +2189,7 @@ const STATIC = {
             "description": "The subscriptions feed does not have implicit personalized recommendations.",
             "tags": [
                 "#daily",
-                "#daily-desktop",
+                "#no-mobile",
                 "#positive",
                 "#video",
                 "#social",
@@ -2219,11 +2211,10 @@ const STATIC = {
             "tags": [
                 "#positive",
                 "#daily",
-                "#daily-mobile",
                 "#tiktok",
                 "#videos"
             ],
-            "views": 154,
+            "views": 162,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2248,10 +2239,9 @@ const STATIC = {
             "description": "Palestinian comedian.",
             "tags": [
                 "#youtube",
-                "#daily",
-                "#optional"
+                "#daily"
             ],
-            "views": 7,
+            "views": 11,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2282,7 +2272,7 @@ const STATIC = {
                 "#daily",
                 "#optional"
             ],
-            "views": 136,
+            "views": 139,
             "likesMobile": 1,
             "dislikesMobile": 2,
             "likesDesktop": 2,
@@ -2293,11 +2283,9 @@ const STATIC = {
             "url": "https://www.youtube.com/watch?v=jxLsiOflofk",
             "description": "How to perform 2 Raka'at (2 Unit) namaz to help in praying Jumma farz namaz.",
             "tags": [
-                "#positive",
-                "#daily",
-                "#optional"
+                "#positive"
             ],
-            "views": 184,
+            "views": 189,
             "likesMobile": 7,
             "dislikesMobile": 0,
             "likesDesktop": 5,
@@ -2341,7 +2329,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 40,
+            "views": 45,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -2380,10 +2368,11 @@ const STATIC = {
             "url": "https://youtu.be/v2gx24YqI68?feature=shared",
             "description": "2 rakat namaz for jumma farz.",
             "tags": [
+                "#positive",
                 "#daily",
                 "#optional"
             ],
-            "views": 11,
+            "views": 15,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 0,

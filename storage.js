@@ -11,8 +11,8 @@
 const DEFAULT_SETTINGS = {
     filterMode: 'lists',
     lists: {
-        tagsAllowlist: '#daily #daily-desktop',
-        tagsBlocklist: '#daily-mobile #optional',
+        tagsAllowlist: '#daily',
+        tagsBlocklist: '#optional',
         urlsAllowlist: '',
         urlsBlocklist: ''
     },
