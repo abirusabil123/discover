@@ -1,10 +1,10 @@
 {
   "metadata": {
     "apiUrl": "https://backenddiscover.duckdns.org:8443",
-    "totalLinks": 177
+    "totalLinks": 178
   },
   "analysis": {
-    "total": 177,
+    "total": 178,
     "filteredMobile": 59,
     "filteredDesktop": 15,
     "blockedMobileUrls": [
@@ -87,7 +87,7 @@
     ],
     "byReason": {},
     "byScore": {
-      "0%": 108,
+      "0%": 109,
       "1-25%": 5,
       "26-50%": 2,
       "51-75%": 1,
@@ -95,7 +95,7 @@
       "80-100%": 61
     },
     "byVoteCount": {
-      "0 votes": 78,
+      "0 votes": 79,
       "1-3 votes": 25,
       "4-10 votes": 12,
       "11-50 votes": 2,
@@ -106,7 +106,7 @@
     "byCountry": [
       {
         "country": "",
-        "count": 6303
+        "count": 6317
       },
       {
         "country": "AE",
@@ -178,7 +178,7 @@
       },
       {
         "country": "IN",
-        "count": 249
+        "count": 250
       },
       {
         "country": "IR",
@@ -264,7 +264,7 @@
     "byMonth": [
       {
         "month": "202612",
-        "count": 75
+        "count": 90
       },
       {
         "month": "202611",
@@ -302,7 +302,7 @@
       },
       {
         "platform": "Android",
-        "count": 23
+        "count": 33
       },
       {
         "platform": "desktop",
@@ -334,7 +334,7 @@
       },
       {
         "platform": "Linux armv81",
-        "count": 181
+        "count": 182
       },
       {
         "platform": "Linux armv81 discover-website",
@@ -350,7 +350,7 @@
       },
       {
         "platform": "Linux x86_64",
-        "count": 483
+        "count": 487
       },
       {
         "platform": "Linux x86_64 discover-website",
@@ -424,11 +424,11 @@
       },
       {
         "product": "discoverAndroid",
-        "count": 23
+        "count": 33
       },
       {
         "product": "discoverWebsite",
-        "count": 545
+        "count": 549
       },
       {
         "product": "discoverWebsite ",
@@ -444,13 +444,13 @@
       },
       {
         "product": "personalWebsite",
-        "count": 21
+        "count": 22
       }
     ],
     "byOrigin": [
       {
         "origin": "",
-        "count": 2640
+        "count": 2651
       },
       {
         "origin": "file://",
@@ -502,7 +502,7 @@
       },
       {
         "origin": "https://discoverall.space",
-        "count": 2699
+        "count": 2703
       },
       {
         "origin": "https://www.linkedin.com/",
@@ -528,7 +528,7 @@
       },
       {
         "path": "/getLinks",
-        "count": 6595
+        "count": 6609
       },
       {
         "path": "/home/abirusabil/Documents/github/abirusabil123.github.io/products.html",
@@ -556,17 +556,17 @@
       },
       {
         "path": "/work-life.html",
-        "count": 11
+        "count": 12
       }
     ],
     "byBotStatus": [
       {
         "status": "Human",
-        "count": 7026
+        "count": 7031
       },
       {
         "status": "Bot",
-        "count": 1757
+        "count": 1767
       }
     ],
     "byHourOfDay": [
@@ -584,11 +584,11 @@
       },
       {
         "hour": 3,
-        "count": 183
+        "count": 184
       },
       {
         "hour": 4,
-        "count": 266
+        "count": 268
       },
       {
         "hour": 5,
@@ -628,7 +628,7 @@
       },
       {
         "hour": 14,
-        "count": 511
+        "count": 513
       },
       {
         "hour": 15,
@@ -636,11 +636,11 @@
       },
       {
         "hour": 16,
-        "count": 647
+        "count": 654
       },
       {
         "hour": 17,
-        "count": 638
+        "count": 641
       },
       {
         "hour": 18,
@@ -670,7 +670,7 @@
     "byDayOfWeek": [
       {
         "dow": 0,
-        "count": 1212
+        "count": 1219
       },
       {
         "dow": 1,
@@ -686,15 +686,15 @@
       },
       {
         "dow": 4,
-        "count": 684
+        "count": 689
       },
       {
         "dow": 5,
-        "count": 1218
+        "count": 1220
       },
       {
         "dow": 6,
-        "count": 2591
+        "count": 2592
       }
     ]
   },
