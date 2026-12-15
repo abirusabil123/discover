@@ -51,7 +51,7 @@ const STATIC = {
                 "#optional",
                 "#curated"
             ],
-            "views": 191,
+            "views": 192,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 3,
@@ -79,7 +79,7 @@ const STATIC = {
                 "#positive",
                 "#learning"
             ],
-            "views": 105,
+            "views": 107,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -221,7 +221,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 183,
+            "views": 185,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -377,7 +377,7 @@ const STATIC = {
                 "#book",
                 "#positive"
             ],
-            "views": 18,
+            "views": 19,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -666,7 +666,7 @@ const STATIC = {
                 "#fatiha",
                 "#islam"
             ],
-            "views": 0,
+            "views": 1,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 0,
@@ -783,7 +783,7 @@ const STATIC = {
                 "#daily",
                 "#news"
             ],
-            "views": 217,
+            "views": 218,
             "likesMobile": 5,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -840,7 +840,7 @@ const STATIC = {
                 "#twitteralternative",
                 "#socialmedia"
             ],
-            "views": 208,
+            "views": 210,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -859,19 +859,6 @@ const STATIC = {
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 3,
-            "dislikesDesktop": 0
-        },
-        {
-            "name": "Fatiha ka tarika",
-            "url": "https://namazein.com/fatiha-ka-tarika/",
-            "description": "How to do fatiha follow through guide.",
-            "tags": [
-                "#curated"
-            ],
-            "views": 102,
-            "likesMobile": 2,
-            "dislikesMobile": 0,
-            "likesDesktop": 2,
             "dislikesDesktop": 0
         },
         {
@@ -942,7 +929,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 380,
+            "views": 381,
             "likesMobile": 41,
             "dislikesMobile": 4,
             "likesDesktop": 19,
@@ -1017,7 +1004,7 @@ const STATIC = {
                 "#palestine",
                 "#free"
             ],
-            "views": 171,
+            "views": 172,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1033,7 +1020,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 355,
+            "views": 356,
             "likesMobile": 4,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -1062,7 +1049,7 @@ const STATIC = {
                 "#daily",
                 "#social-media"
             ],
-            "views": 70,
+            "views": 71,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1220,7 +1207,7 @@ const STATIC = {
                 "#company",
                 "#rumors"
             ],
-            "views": 12,
+            "views": 13,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1235,7 +1222,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 158,
+            "views": 160,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1475,7 +1462,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 501,
+            "views": 503,
             "likesMobile": 56,
             "dislikesMobile": 4,
             "likesDesktop": 28,
@@ -1489,7 +1476,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 117,
+            "views": 118,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1574,7 +1561,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 373,
+            "views": 374,
             "likesMobile": 8,
             "dislikesMobile": 0,
             "likesDesktop": 6,
@@ -1591,7 +1578,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 252,
+            "views": 255,
             "likesMobile": 3,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1708,7 +1695,7 @@ const STATIC = {
                 "#new",
                 "#tech"
             ],
-            "views": 184,
+            "views": 185,
             "likesMobile": 0,
             "dislikesMobile": 1,
             "likesDesktop": 3,
@@ -1796,7 +1783,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 116,
+            "views": 117,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1830,7 +1817,7 @@ const STATIC = {
                 "#optional",
                 "#no-mobile"
             ],
-            "views": 37,
+            "views": 38,
             "likesMobile": 0,
             "dislikesMobile": 1000,
             "likesDesktop": 1,
@@ -2053,7 +2040,7 @@ const STATIC = {
                 "#no-mobile",
                 "#social-media"
             ],
-            "views": 65,
+            "views": 66,
             "likesMobile": 0,
             "dislikesMobile": 1000,
             "likesDesktop": 1,
@@ -2086,7 +2073,7 @@ const STATIC = {
                 "#journalism",
                 "#daily"
             ],
-            "views": 29,
+            "views": 31,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2117,7 +2104,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 322,
+            "views": 323,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2133,7 +2120,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 300,
+            "views": 301,
             "likesMobile": 3,
             "dislikesMobile": 1,
             "likesDesktop": 2,
@@ -2228,7 +2215,7 @@ const STATIC = {
                 "#tiktok",
                 "#videos"
             ],
-            "views": 165,
+            "views": 166,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2255,7 +2242,7 @@ const STATIC = {
                 "#youtube",
                 "#daily"
             ],
-            "views": 13,
+            "views": 15,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2286,7 +2273,7 @@ const STATIC = {
                 "#daily",
                 "#optional"
             ],
-            "views": 139,
+            "views": 141,
             "likesMobile": 1,
             "dislikesMobile": 2,
             "likesDesktop": 2,
@@ -2343,10 +2330,10 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 47,
+            "views": 50,
             "likesMobile": 0,
             "dislikesMobile": 0,
-            "likesDesktop": 2,
+            "likesDesktop": 3,
             "dislikesDesktop": 0
         },
         {
