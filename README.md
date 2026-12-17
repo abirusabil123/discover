@@ -1,6 +1,6 @@
 # 🌏 Discover - Open source no personalized recommendation algorithm social media
 A modern web application that helps you discover amazing links.  
-Features include random link loading, app usage tracking, likes/dislikes functionality, and the ability to add new links.  
+Features include random link loading, app usage tracking, likes/dislikes functionality, and the ability to add new links.
 We host the backend locally using reproducible containers. We have a frontend only fallback to maintain availability.
 
 <img src="image2.png" alt="drawing" width="200rem"/>
@@ -28,9 +28,25 @@ It is like tiktok for web links.
 
 Completely self reliant and you can share links with the whole world, upvote them, downvote them, and it shows these counts including visits. To prevent abuse, bad links are automatically removed if they get many downvotes that are more than 80% of total votes.
 
-This is my contribution so you don't use personalized recommendation algorithms social media. They cause echo chamber radicalization.
-
-Let's go back to before 2005, before EdgeRank was released. 
+This is my contribution so you don't use personalized recommendation algorithms social media. Personalized recommendation algorithms are addictive, makes people show increasing tolerance for extreme content, makes people show withdrawal symptoms, and cause echo chamber radicalization. Personalized recommendation algorithms are digital drugs which would make personalized recommendation algorithms haram in Islam.
+<a href="https://doi.org/10.1016/j.addbeh.2016.03.006" target="_blank" rel="noopener"
+    title="Andreassen, C. S., Pallesen, S., & Griffiths, M. D. (2017). The relationships between addictive use of social media, narcissism, and self-esteem: Findings from a large national survey. Addictive Behaviors, 64, 287-293.">
+    <sup>[1]</sup>
+</a>
+<a href="https://doi.org/10.3390/ijerph8093528" target="_blank" rel="noopener"
+    title="Kuss, D. J., & Griffiths, M. D. (2011). Online social networking and addiction—A review of the psychological literature. International Journal of Environmental Research and Public Health, 8(9), 3528-3552.">
+    <sup>[2]</sup>
+</a>
+<a href="https://doi.org/10.1145/3351095.3372879" target="_blank" rel="noopener"
+    title="Ribeiro, M. H., Ottoni, R., West, R., Almeida, V. A. F., & Meira, W. (2020). Auditing radicalization pathways on YouTube. In Proceedings of the 2020 Conference on Fairness, Accountability, and Transparency (FAT* '20), 131-141.">
+    <sup>[3]</sup>
+</a>
+<a href="https://doi.org/10.1073/pnas.2023301118" target="_blank" rel="noopener"
+    title="Cinelli, M., De Francisci Morales, G., Galeazzi, A., Quattrociocchi, W., & Starnini, M. (2021). The echo chamber effect on social media. Proceedings of the National Academy of Sciences, 118(9), e2023301118.">
+    <sup>[4]</sup>
+</a>
+                    
+Let's go back to before 2005, before EdgeRank was released.
 
 ## Review links
 ```
