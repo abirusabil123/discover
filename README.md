@@ -66,4 +66,4 @@ python addLicenseHeader.py
 # Learnings
 
 1. The successful point of reference for the UI is StumbleUpon. If we just show the links without opening the links in previous and next buttons, the experience is not relaxing and fun for the user. We need to open the links on every previous, I'm feeling lucky, and next button presses. This will make the user explore the new content in every link and get encouragement to continue his/her exploration.
-2. We have added the support for the user to browse his/her submitted but not yet approved links as well in local storage with option to download all the user submitted links in csv format so that the user does not have to rely on globally approved server links.
+2. We have added the support for the user to browse his/her submitted but not yet approved links as well in local storage with option to download all the user submitted links in csv format so that the user does not have to rely on globally approved server links and to avoid any lost user data.
