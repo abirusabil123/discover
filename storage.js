@@ -177,6 +177,11 @@ function deleteLocalLink(index) {
 }
 
 function clearLocalLinks() {
+    const links = getLocalSubmittedLinks();
+    if (links.length === 0) {
+        alert('No local submitted links to delete.');
+        return;
+    }
     confirmPopup('Clear all locally submitted links? This cannot be undone.', () => {
         localStorage.removeItem('discover-local-submitted-links');
         loadLocalSubmittedLinks();
