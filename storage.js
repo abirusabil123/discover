@@ -168,7 +168,7 @@ function loadLocalSubmittedLinks() {
 function deleteLocalLink(index) {
     const link = getLocalSubmittedLinks()[index];
     if (!link) return;
-    confirmPopup(`Remove "${link.name || 'Untitled'}" from this device?`, () => {
+    confirmPopup(`Remove local link "${link.name || 'Untitled'}" from this device? This cannot be undone.`, () => {
         const links = getLocalSubmittedLinks();
         links.splice(index, 1);
         localStorage.setItem('discover-local-submitted-links', JSON.stringify(links));
@@ -182,7 +182,7 @@ function clearLocalLinks() {
         alert('No local submitted links to delete.');
         return;
     }
-    confirmPopup('Clear all locally submitted links? This cannot be undone.', () => {
+    confirmPopup('Clear all local links from this device? This cannot be undone.', () => {
         localStorage.removeItem('discover-local-submitted-links');
         loadLocalSubmittedLinks();
     });
