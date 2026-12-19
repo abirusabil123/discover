@@ -167,6 +167,9 @@ function loadLocalSubmittedLinks() {
 
 function deleteLocalLink(index) {
     const links = getLocalSubmittedLinks();
+    const link = links[index];
+    if (!link) return;
+    if (!confirm(`Remove "${link.name}" from this device?`)) return;
     links.splice(index, 1);
     localStorage.setItem('discover-local-submitted-links', JSON.stringify(links));
     loadLocalSubmittedLinks();
