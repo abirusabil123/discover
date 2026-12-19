@@ -166,19 +166,21 @@ function loadLocalSubmittedLinks() {
 }
 
 function deleteLocalLink(index) {
-    const links = getLocalSubmittedLinks();
-    const link = links[index];
+    const link = getLocalSubmittedLinks()[index];
     if (!link) return;
-    if (!confirm(`Remove "${link.name}" from this device?`)) return;
-    links.splice(index, 1);
-    localStorage.setItem('discover-local-submitted-links', JSON.stringify(links));
-    loadLocalSubmittedLinks();
+    confirmPopup(`Remove "${link.name || 'Untitled'}" from this device?`, () => {
+        const links = getLocalSubmittedLinks();
+        links.splice(index, 1);
+        localStorage.setItem('discover-local-submitted-links', JSON.stringify(links));
+        loadLocalSubmittedLinks();
+    });
 }
 
 function clearLocalLinks() {
-    if (!confirm('Clear all locally submitted links? This cannot be undone.')) return;
-    localStorage.removeItem('discover-local-submitted-links');
-    loadLocalSubmittedLinks();
+    confirmPopup('Clear all locally submitted links? This cannot be undone.', () => {
+        localStorage.removeItem('discover-local-submitted-links');
+        loadLocalSubmittedLinks();
+    });
 }
 
 function csvEscape(value) {
@@ -214,4 +216,25 @@ function downloadLocalLinksCSV() {
     a.click();
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
+}
+
+function confirmPopup(message, onYes) {
+    const overlay = document.createElement('div');
+    overlay.style.cssText =
+        'position:fixed;inset:0;background:rgba(0,0,0,.7);display:flex;' +
+        'align-items:center;justify-content:center;z-index:10000;';
+    overlay.innerHTML =
+        '<div style="background:#1a1a1a;padding:1.5rem;border-radius:.75rem;' +
+        'max-width:22rem;width:90%;text-align:center;color:#fff;">' +
+        '<p style="margin-bottom:1rem;line-height:1.5;"></p>' +
+        '<div style="display:flex;gap:.5rem;justify-content:center;">' +
+        '<button class="btn" data-no>Cancel</button>' +
+        '<button class="btn" data-yes style="background:#dc2626;">Yes</button>' +
+        '</div></div>';
+    overlay.querySelector('p').textContent = message;
+    overlay.addEventListener('click', e => {
+        if (e.target === overlay || e.target.hasAttribute('data-no')) overlay.remove();
+        else if (e.target.hasAttribute('data-yes')) { overlay.remove(); onYes(); }
+    });
+    document.body.appendChild(overlay);
 }
