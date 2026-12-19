@@ -200,7 +200,6 @@ function populateFilterModePage() {
     const mode = document.querySelector('input[name="filter-mode"]:checked')?.value || 'lists';
     document.getElementById('lists-filter-section').style.display = mode === 'lists' ? 'block' : 'none';
     document.getElementById('individual-filter-section').style.display = mode === 'individual' ? 'block' : 'none';
-    saveSettings();
     if (mode === 'individual') {
         loadIndividualFilter();
     }
@@ -223,4 +222,5 @@ function resetToDefaults() {
     if (splashToggle) splashToggle.checked = DEFAULT_SETTINGS.splashEnabled;
 
     populateFilterModePage();
+    saveSettings();
 }

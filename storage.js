@@ -81,11 +81,134 @@ function applySettings() {
             filterUrlsBlocklist.value = lists.urlsBlocklist;
 
             populateFilterModePage();
+            loadLocalSubmittedLinks();
         }
 
         const splashToggle = document.getElementById('splash-toggle');
-        if (splashToggle) splashToggle.checked = settings.splashEnabled;
+        if (splashToggle) {
+            splashToggle.checked = settings.splashEnabled;
+        }
     } catch (e) {
         console.warn('Could not load settings', e);
     }
+}
+
+function saveLocalSubmittedLink(linkData) {
+    try {
+        const existing = JSON.parse(localStorage.getItem('discover-local-submitted-links') || '[]');
+        existing.push({
+            name: linkData.name,
+            url: linkData.url,
+            description: linkData.description,
+            tags: linkData.tags,
+            submittedAt: new Date().toISOString()
+        });
+        localStorage.setItem('discover-local-submitted-links', JSON.stringify(existing));
+    } catch (e) {
+        console.warn('Could not persist submitted link locally', e);
+    }
+}
+
+function getLocalSubmittedLinks() {
+    try {
+        return JSON.parse(localStorage.getItem('discover-local-submitted-links') || '[]');
+    } catch (e) {
+        return [];
+    }
+}
+
+function loadLocalSubmittedLinks() {
+    const container = document.getElementById('local-submitted-links');
+    if (!container) return;
+
+    const links = getLocalSubmittedLinks();
+    container.innerHTML = '';
+
+    if (links.length === 0) {
+        container.innerHTML =
+            '<p style="text-align:center;color:gray;padding:0.5rem;">No locally submitted links yet.</p>';
+        return;
+    }
+
+    links.forEach((link, index) => {
+        const row = document.createElement('div');
+        row.className = 'individual-link-row';
+
+        const info = document.createElement('div');
+        info.className = 'individual-link-info';
+
+        const name = document.createElement('span');
+        name.className = 'individual-link-name';
+        name.textContent = link.name || 'Untitled';
+
+        const url = document.createElement('a');
+        url.className = 'individual-link-url';
+        url.href = link.url;
+        url.target = '_blank';
+        url.rel = 'noopener noreferrer';
+        url.textContent = `(${link.url})`;
+
+        info.appendChild(name);
+        info.appendChild(document.createTextNode(' '));
+        info.appendChild(url);
+
+        const delBtn = document.createElement('button');
+        delBtn.className = 'btn';
+        delBtn.textContent = '🗑️';
+        delBtn.style.cssText = 'margin-left:auto;padding:0.25rem 0.5rem;';
+        delBtn.title = 'Remove from this device';
+        delBtn.onclick = () => deleteLocalLink(index);
+
+        row.appendChild(info);
+        row.appendChild(delBtn);
+        container.appendChild(row);
+    });
+}
+
+function deleteLocalLink(index) {
+    const links = getLocalSubmittedLinks();
+    links.splice(index, 1);
+    localStorage.setItem('discover-local-submitted-links', JSON.stringify(links));
+    loadLocalSubmittedLinks();
+}
+
+function clearLocalLinks() {
+    if (!confirm('Clear all locally submitted links? This cannot be undone.')) return;
+    localStorage.removeItem('discover-local-submitted-links');
+    loadLocalSubmittedLinks();
+}
+
+function csvEscape(value) {
+    if (value === undefined || value === null) return '';
+    let s = Array.isArray(value) ? value.join(' ') : String(value);
+    s = s.replace(/"/g, '""');
+    if (s.includes(',') || s.includes('"') || s.includes('\n') || s.includes('\r')) {
+        s = `"${s}"`;
+    }
+    return s;
+}
+
+function downloadLocalLinksCSV() {
+    const links = getLocalSubmittedLinks();
+    if (links.length === 0) {
+        alert('No local submitted links to download.');
+        return;
+    }
+
+    const headers = ['name', 'url', 'description', 'tags', 'submittedAt'];
+    const rows = [headers.join(',')];
+    links.forEach(link => {
+        rows.push(headers.map(h => csvEscape(link[h])).join(','));
+    });
+
+    const csv = rows.join('\r\n');
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = 'discover-submitted-links.csv';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    URL.revokeObjectURL(url);
 }

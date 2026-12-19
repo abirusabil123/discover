@@ -126,6 +126,10 @@ async function updateLinkStats(linkUrl, action) {
         return;
     }
 
+    if (link.isLocal) {
+        return;
+    }
+
     // Optimistic update - update UI immediately
     const currentStats = {
         views: parseInt(document.getElementById('views-count').textContent) || 0,
@@ -334,7 +338,8 @@ function updateCurrentSiteInfo(link) {
     const dislikesDesktopBtn = document.getElementById('dislikesDesktop-btn');
 
     linkElement.href = link.url;
-    linkElement.textContent = `${link.name} - ${link.url}`;
+    const displayName = link.isLocal ? `${link.name} (local)` : link.name;
+    linkElement.textContent = `${displayName} - ${link.url}`;
 
     // Add description as a separate element
     const description = document.getElementById('link-description');
@@ -352,8 +357,18 @@ function updateCurrentSiteInfo(link) {
     }
 
     // Reset button states
-    if (likesDesktopBtn) likesDesktopBtn.classList.remove('likesDesktopd');
-    if (dislikesDesktopBtn) dislikesDesktopBtn.classList.remove('dislikesDesktopd');
+    const disabled = !!link.isLocal;
+    if (likesDesktopBtn) {
+        likesDesktopBtn.classList.remove('likesDesktopd');
+        likesDesktopBtn.disabled = disabled;
+        likesDesktopBtn.classList.toggle('local-link-btn', disabled);
+    }
+    if (dislikesDesktopBtn) {
+        dislikesDesktopBtn.classList.remove('dislikesDesktopd');
+        dislikesDesktopBtn.disabled = disabled;
+        dislikesDesktopBtn.classList.toggle('local-link-btn', disabled);
+
+    }
 
     // Update stats with current data (force update for initial load)
     updateStatsDisplay({

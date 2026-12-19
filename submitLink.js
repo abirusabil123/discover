@@ -50,16 +50,15 @@ async function submitLink(event) {
             tags: selectedTags.length > 0 ? selectedTags : ['user-submitted']
         };
 
+        saveLocalSubmittedLink(linkData);
         await apiCall('/addlink', {
             method: 'POST',
             body: linkData
         });
 
-        // Success — apiCall threw if we got here on a non-2xx
         showSuccessMessage('Link submitted for spam review successfully! The link will be live globally after review and approval 🎉');
         hideAddLinkForm();
         selectedTags = [];
-
     } catch (error) {
         console.error('Error submitting link:', error);
         if (error.name === 'AbortError') {

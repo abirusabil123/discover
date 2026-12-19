@@ -33,13 +33,15 @@
             <h2 style="text-align: center; margin: 1rem;">🔽 Filters</h2>
             <div id="filter-success" class="success-message" style="text-align: center;">🔄 Applying filter.</div>
 
-            <div class="filter-mode-selector" style="text-align:center; margin:1rem 0;">
+            <div class="filter-mode-selector" style="text-align:center;">
                 <label class="filter-mode-option">
-                    <input type="radio" name="filter-mode" value="lists" onchange="populateFilterModePage()" checked>
+                    <input type="radio" name="filter-mode" value="lists"
+                        onchange="populateFilterModePage();saveSettings();" checked>
                     <span>📋 Lists</span>
                 </label>
                 <label class="filter-mode-option">
-                    <input type="radio" name="filter-mode" value="individual" onchange="populateFilterModePage()">
+                    <input type="radio" name="filter-mode" value="individual"
+                        onchange="populateFilterModePage();saveSettings();">
                     <span>🔗 Individual</span>
                 </label>
             </div>
@@ -87,8 +89,8 @@
 
 
 
-            <h2 style="text-align: center; margin: 1rem;">🎚️ Preferences</h2>
-            <div style="margin: 2rem; text-align: center;">
+            <h2 style="text-align: center;margin: 1rem;">🎚️ Preferences</h2>
+            <div style="text-align: center;">
                 <label style="color: #fff; display: inline-flex; align-items: center; gap: 0.5rem;">
                     <input type="checkbox" id="splash-toggle" onchange="saveSettings()">
                     Show splash screen
@@ -97,13 +99,21 @@
 
 
             <button id="reset-defaults-btn" class="btn" onclick="resetToDefaults()"
-                style="display:block;margin:auto;background-color: #500;">RESET ALL SETTINGS TO DEFAULT</button>
+                style="display:block; margin: 1rem auto; background-color: #500;">RESET ALL SETTINGS TO
+                DEFAULT</button>
 
 
             <h1 style="text-align: center;padding: 3rem;">📦 MORE</h1>
 
-            <div style="margin: 2rem auto; max-width: 24rem;">
-                <h2 style="text-align: center; margin: 1rem;">⌨️ Keyboard Shortcuts</h2>
+            <h2 style="text-align: center; margin: 1rem;">📤 My Submitted Links (Local)</h2>
+            <div id="local-submitted-links" style="max-width: 24rem; margin: auto;"></div>
+            <div style="text-align: center;">
+                <button class="btn" onclick="downloadLocalLinksCSV()">📥 Download CSV</button>
+                <button class="btn" onclick="clearLocalLinks()">🗑️ Clear All</button>
+            </div>
+
+            <div style="margin: auto; max-width: 24rem;">
+                <h2 style="text-align: center;margin: 1rem;">⌨️ Keyboard Shortcuts</h2>
                 <table style="width: 100%; border-collapse: collapse; color: #fff;">
                     <tbody>
                         <tr style="border-bottom: 1px solid #333;">
@@ -149,15 +159,15 @@
 
             <div>
                 <h2 style="text-align: center;margin: 1rem;">📱 Try out our Android app:</h2>
-                <p style="text-align: center;margin: 1rem;"><a href="https://github.com/abirusabil123/discover/releases"
+                <p style="text-align: center;"><a href="https://github.com/abirusabil123/discover/releases"
                         target="_blank">https://github.com/abirusabil123/discover/releases</a>
                 </p>
                 <h2 style="text-align: center;margin: 1rem;">📝 Grievance/Feedback:</h2>
-                <p style="text-align: center;margin: 1rem;"><a href="https://github.com/abirusabil123/discover/issues"
+                <p style="text-align: center;"><a href="https://github.com/abirusabil123/discover/issues"
                         target="_blank">https://github.com/abirusabil123/discover/issues</a>
                 </p>
                 <h2 style="text-align: center;margin: 1rem;">📖 About:</h2>
-                <p style="text-align: center;margin: 1rem;"><a href="https://github.com/abirusabil123/discover"
+                <p style="text-align: center;"><a href="https://github.com/abirusabil123/discover"
                         target="_blank">https://github.com/abirusabil123/discover</a>
                 </p>
             </div>

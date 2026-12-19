@@ -65,6 +65,26 @@ async function logFrontendError(message, level = 'error', stack = null) {
     }
 }
 
+function getAllLinksWithLocal() {
+    const locals = getLocalSubmittedLinks();
+    if (locals.length === 0) return allLinks;   // fast path — unchanged behavior
+
+    const localEntries = locals
+        .map(l => ({
+            name: l.name,
+            url: l.url,
+            description: l.description,
+            tags: l.tags,
+            views: 1,
+            likesDesktop: 0,
+            dislikesDesktop: 0,
+            reviewStatus: 0,
+            isLocal: true
+        }));
+
+    return allLinks.concat(localEntries);
+}
+
 function filterAllLinks() {
     const filters = getFilterList();
     console.log(
@@ -72,7 +92,7 @@ function filterAllLinks() {
         '\nApplying urls filter:', filters.urlsAllowlist, filters.urlsBlocklist
     );
 
-    apiLinks = allLinks.filter(link => {
+    apiLinks = getAllLinksWithLocal().filter(link => {
         // Allowlist: must contain at least one allowed tag
         if (filters.tagsAllowlist.length > 0 &&
             !filters.tagsAllowlist.some(t => link.tags.includes(t))) {
@@ -94,7 +114,7 @@ function filterAllLinks() {
             return false;
         }
 
-        if (link?.reviewStatus === 0) {
+        if (link?.reviewStatus === 0 && !link.isLocal) {
             return false;
         }
         if (needToIgnore(link.likesDesktop, link.dislikesDesktop)) {
