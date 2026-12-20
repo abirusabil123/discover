@@ -182,7 +182,7 @@ function clearLocalLinks() {
         alert('No local submitted links to delete.');
         return;
     }
-    confirmPopup('Clear all local links from this device? This cannot be undone.', () => {
+    confirmPopup('Clear all local links from this device? This cannot be undone. You might want to download the .csv file of all local links before deleting.', () => {
         localStorage.removeItem('discover-local-submitted-links');
         loadLocalSubmittedLinks();
     });
