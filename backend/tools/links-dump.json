@@ -23,7 +23,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 72,
+    "views": 73,
     "likesMobile": 2,
     "dislikesMobile": 1000,
     "likesDesktop": 2,
@@ -40,7 +40,7 @@
       "#optional",
       "#curated"
     ],
-    "views": 192,
+    "views": 194,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 3,
@@ -85,7 +85,7 @@
       "#positive",
       "#learning"
     ],
-    "views": 107,
+    "views": 115,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -214,6 +214,37 @@
     "reviewStatus": 1
   },
   {
+    "url": "https://attentioncafe.ai/",
+    "name": "AttentionCafe",
+    "description": "AI learning material from AI architects.",
+    "tags": [
+      "#learning",
+      "#ai"
+    ],
+    "views": 0,
+    "likesMobile": 0,
+    "dislikesMobile": 0,
+    "likesDesktop": 0,
+    "dislikesDesktop": 0,
+    "reviewStatus": 1
+  },
+  {
+    "url": "https://attentioncafe.ai/#trace/attention",
+    "name": "AttentionCafe: Deep Trace Attention",
+    "description": "Trace how attention works in the AI transformer architecture",
+    "tags": [
+      "#learning",
+      "#ai",
+      "#attention"
+    ],
+    "views": 0,
+    "likesMobile": 0,
+    "dislikesMobile": 0,
+    "likesDesktop": 0,
+    "dislikesDesktop": 0,
+    "reviewStatus": 1
+  },
+  {
     "url": "https://bazel.build/basics",
     "name": "Software build systems",
     "description": "The best guide on how software build systems work and their evolution. Bazel is the best build system by Google offering 0.5 second incremental build times using functional programming concepts.",
@@ -237,7 +268,7 @@
       "#positive",
       "#daily"
     ],
-    "views": 185,
+    "views": 189,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 2,
@@ -304,7 +335,7 @@
       "#daily",
       "#no-mobile"
     ],
-    "views": 206,
+    "views": 207,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 3,
@@ -505,6 +536,21 @@
     "likesDesktop": 0,
     "dislikesDesktop": 1000,
     "reviewStatus": 1
+  },
+  {
+    "url": "https://example.com/",
+    "name": "example",
+    "description": "It's a local example.",
+    "tags": [
+      "#example",
+      "#test"
+    ],
+    "views": 0,
+    "likesMobile": 0,
+    "dislikesMobile": 0,
+    "likesDesktop": 0,
+    "dislikesDesktop": 0,
+    "reviewStatus": 0
   },
   {
     "url": "https://excalidraw.com/",
@@ -872,7 +918,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 214,
+    "views": 215,
     "likesMobile": 2,
     "dislikesMobile": 1000,
     "likesDesktop": 1,
@@ -920,7 +966,7 @@
       "#daily",
       "#news"
     ],
-    "views": 218,
+    "views": 223,
     "likesMobile": 5,
     "dislikesMobile": 0,
     "likesDesktop": 2,
@@ -981,10 +1027,10 @@
       "#twitteralternative",
       "#socialmedia"
     ],
-    "views": 210,
+    "views": 215,
     "likesMobile": 0,
     "dislikesMobile": 0,
-    "likesDesktop": 1,
+    "likesDesktop": 2,
     "dislikesDesktop": 0,
     "reviewStatus": 1
   },
@@ -1096,7 +1142,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 381,
+    "views": 384,
     "likesMobile": 41,
     "dislikesMobile": 4,
     "likesDesktop": 19,
@@ -1190,7 +1236,7 @@
       "#palestine",
       "#free"
     ],
-    "views": 172,
+    "views": 177,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 2,
@@ -1207,7 +1253,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 356,
+    "views": 362,
     "likesMobile": 4,
     "dislikesMobile": 0,
     "likesDesktop": 4,
@@ -1238,7 +1284,7 @@
       "#daily",
       "#social-media"
     ],
-    "views": 71,
+    "views": 78,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 2,
@@ -1407,7 +1453,7 @@
       "#company",
       "#rumors"
     ],
-    "views": 13,
+    "views": 18,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -1423,7 +1469,7 @@
       "#positive",
       "#daily"
     ],
-    "views": 160,
+    "views": 165,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -1635,7 +1681,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 161,
+    "views": 163,
     "likesMobile": 3,
     "dislikesMobile": 1000,
     "likesDesktop": 3,
@@ -1710,7 +1756,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 503,
+    "views": 508,
     "likesMobile": 56,
     "dislikesMobile": 4,
     "likesDesktop": 28,
@@ -1725,7 +1771,7 @@
       "#daily",
       "#positive"
     ],
-    "views": 118,
+    "views": 123,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -1771,7 +1817,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 105,
+    "views": 107,
     "likesMobile": 2,
     "dislikesMobile": 1000,
     "likesDesktop": 5,
@@ -1816,7 +1862,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 374,
+    "views": 379,
     "likesMobile": 8,
     "dislikesMobile": 0,
     "likesDesktop": 6,
@@ -1834,7 +1880,7 @@
       "#positive",
       "#daily"
     ],
-    "views": 255,
+    "views": 259,
     "likesMobile": 3,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -1959,7 +2005,7 @@
       "#new",
       "#tech"
     ],
-    "views": 185,
+    "views": 190,
     "likesMobile": 0,
     "dislikesMobile": 1,
     "likesDesktop": 3,
@@ -2118,7 +2164,7 @@
       "#daily",
       "#positive"
     ],
-    "views": 117,
+    "views": 122,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2409,7 +2455,7 @@
       "#no-mobile",
       "#social-media"
     ],
-    "views": 66,
+    "views": 69,
     "likesMobile": 0,
     "dislikesMobile": 1000,
     "likesDesktop": 1,
@@ -2428,7 +2474,7 @@
       "#beautiful",
       "#daily"
     ],
-    "views": 274,
+    "views": 277,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 4,
@@ -2444,7 +2490,7 @@
       "#journalism",
       "#daily"
     ],
-    "views": 31,
+    "views": 40,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2477,7 +2523,7 @@
       "#social",
       "#media"
     ],
-    "views": 323,
+    "views": 329,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2494,7 +2540,7 @@
       "#social",
       "#media"
     ],
-    "views": 301,
+    "views": 306,
     "likesMobile": 3,
     "dislikesMobile": 1,
     "likesDesktop": 2,
@@ -2511,7 +2557,7 @@
       "#learning",
       "#positive"
     ],
-    "views": 40,
+    "views": 41,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2556,7 +2602,7 @@
       "#video",
       "#positive"
     ],
-    "views": 137,
+    "views": 141,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2578,7 +2624,7 @@
       "#regular",
       "#repeat"
     ],
-    "views": 143,
+    "views": 145,
     "likesMobile": 2,
     "dislikesMobile": 0,
     "likesDesktop": 4,
@@ -2595,7 +2641,7 @@
       "#tiktok",
       "#videos"
     ],
-    "views": 166,
+    "views": 173,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2624,7 +2670,7 @@
       "#youtube",
       "#daily"
     ],
-    "views": 15,
+    "views": 23,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2657,7 +2703,7 @@
       "#daily",
       "#optional"
     ],
-    "views": 141,
+    "views": 142,
     "likesMobile": 1,
     "dislikesMobile": 2,
     "likesDesktop": 2,
@@ -2718,7 +2764,7 @@
       "#positive",
       "#daily"
     ],
-    "views": 50,
+    "views": 54,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 3,
@@ -2764,7 +2810,7 @@
       "#daily",
       "#optional"
     ],
-    "views": 15,
+    "views": 16,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 0,
