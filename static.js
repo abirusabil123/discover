@@ -79,7 +79,7 @@ const STATIC = {
                 "#positive",
                 "#learning"
             ],
-            "views": 115,
+            "views": 117,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -250,7 +250,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 189,
+            "views": 192,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -463,6 +463,20 @@ const STATIC = {
                 "#positive"
             ],
             "views": 2,
+            "likesMobile": 0,
+            "dislikesMobile": 0,
+            "likesDesktop": 0,
+            "dislikesDesktop": 0
+        },
+        {
+            "name": "free media heck yeah",
+            "url": "https://fmhy.net/",
+            "description": "Browse lists of free stuff on the internet. There is a focus on English content.",
+            "tags": [
+                "#free",
+                "#lists"
+            ],
+            "views": 0,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 0,
@@ -812,7 +826,7 @@ const STATIC = {
                 "#daily",
                 "#news"
             ],
-            "views": 223,
+            "views": 224,
             "likesMobile": 5,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -869,7 +883,7 @@ const STATIC = {
                 "#twitteralternative",
                 "#socialmedia"
             ],
-            "views": 215,
+            "views": 216,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1010,6 +1024,20 @@ const STATIC = {
             "dislikesDesktop": 0
         },
         {
+            "name": "Opencode",
+            "url": "https://opencode.ai/",
+            "description": "A free and open source coding assistant.",
+            "tags": [
+                "#free",
+                "#ai"
+            ],
+            "views": 0,
+            "likesMobile": 0,
+            "dislikesMobile": 0,
+            "likesDesktop": 0,
+            "dislikesDesktop": 0
+        },
+        {
             "name": "openverse",
             "url": "https://openverse.org/",
             "description": "Get free CC0 and other licensed media.",
@@ -1078,7 +1106,7 @@ const STATIC = {
                 "#daily",
                 "#social-media"
             ],
-            "views": 78,
+            "views": 81,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1251,7 +1279,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 165,
+            "views": 167,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1491,7 +1519,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 508,
+            "views": 510,
             "likesMobile": 56,
             "dislikesMobile": 4,
             "likesDesktop": 28,
@@ -1505,7 +1533,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 123,
+            "views": 125,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1607,7 +1635,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 259,
+            "views": 261,
             "likesMobile": 3,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1761,6 +1789,20 @@ const STATIC = {
             "dislikesDesktop": 0
         },
         {
+            "name": "Example link",
+            "url": "https://www.example.com/",
+            "description": "Example link to test internet access and html rendering.",
+            "tags": [
+                "#beautiful",
+                "#gorgeous"
+            ],
+            "views": 25,
+            "likesMobile": 0,
+            "dislikesMobile": 1000,
+            "likesDesktop": 6,
+            "dislikesDesktop": 0
+        },
+        {
             "name": "FIFA 12 songs",
             "url": "https://www.fifplay.com/fifa-12/soundtrack/",
             "description": "The great FIFA 12 soundtrack for those who love nostalgia.",
@@ -1812,7 +1854,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 122,
+            "views": 123,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2087,7 +2129,7 @@ const STATIC = {
                 "#beautiful",
                 "#daily"
             ],
-            "views": 277,
+            "views": 278,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -2102,7 +2144,7 @@ const STATIC = {
                 "#journalism",
                 "#daily"
             ],
-            "views": 40,
+            "views": 41,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2133,7 +2175,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 329,
+            "views": 330,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2149,7 +2191,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 306,
+            "views": 307,
             "likesMobile": 3,
             "dislikesMobile": 1,
             "likesDesktop": 2,
@@ -2207,7 +2249,7 @@ const STATIC = {
                 "#video",
                 "#positive"
             ],
-            "views": 141,
+            "views": 142,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2244,7 +2286,7 @@ const STATIC = {
                 "#tiktok",
                 "#videos"
             ],
-            "views": 173,
+            "views": 174,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2271,7 +2313,7 @@ const STATIC = {
                 "#youtube",
                 "#daily"
             ],
-            "views": 23,
+            "views": 24,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2359,7 +2401,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 54,
+            "views": 55,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 3,

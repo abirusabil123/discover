@@ -85,7 +85,7 @@
       "#positive",
       "#learning"
     ],
-    "views": 115,
+    "views": 117,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -268,7 +268,7 @@
       "#positive",
       "#daily"
     ],
-    "views": 189,
+    "views": 192,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 2,
@@ -538,21 +538,6 @@
     "reviewStatus": 1
   },
   {
-    "url": "https://example.com/",
-    "name": "example",
-    "description": "It's a local example.",
-    "tags": [
-      "#example",
-      "#test"
-    ],
-    "views": 0,
-    "likesMobile": 0,
-    "dislikesMobile": 0,
-    "likesDesktop": 0,
-    "dislikesDesktop": 0,
-    "reviewStatus": 0
-  },
-  {
     "url": "https://excalidraw.com/",
     "name": "excalidraw",
     "description": "Make design diagrams in your browser.",
@@ -560,6 +545,21 @@
       "#positive"
     ],
     "views": 2,
+    "likesMobile": 0,
+    "dislikesMobile": 0,
+    "likesDesktop": 0,
+    "dislikesDesktop": 0,
+    "reviewStatus": 1
+  },
+  {
+    "url": "https://fmhy.net/",
+    "name": "free media heck yeah",
+    "description": "Browse lists of free stuff on the internet. There is a focus on English content.",
+    "tags": [
+      "#free",
+      "#lists"
+    ],
+    "views": 0,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 0,
@@ -966,7 +966,7 @@
       "#daily",
       "#news"
     ],
-    "views": 223,
+    "views": 224,
     "likesMobile": 5,
     "dislikesMobile": 0,
     "likesDesktop": 2,
@@ -1027,7 +1027,7 @@
       "#twitteralternative",
       "#socialmedia"
     ],
-    "views": 215,
+    "views": 216,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 2,
@@ -1212,6 +1212,21 @@
     "reviewStatus": 1
   },
   {
+    "url": "https://opencode.ai/",
+    "name": "Opencode",
+    "description": "A free and open source coding assistant.",
+    "tags": [
+      "#free",
+      "#ai"
+    ],
+    "views": 0,
+    "likesMobile": 0,
+    "dislikesMobile": 0,
+    "likesDesktop": 0,
+    "dislikesDesktop": 0,
+    "reviewStatus": 1
+  },
+  {
     "url": "https://openverse.org/",
     "name": "openverse",
     "description": "Get free CC0 and other licensed media.",
@@ -1284,7 +1299,7 @@
       "#daily",
       "#social-media"
     ],
-    "views": 78,
+    "views": 81,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 2,
@@ -1469,7 +1484,7 @@
       "#positive",
       "#daily"
     ],
-    "views": 165,
+    "views": 167,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -1756,7 +1771,7 @@
       "#curated",
       "#sample"
     ],
-    "views": 508,
+    "views": 510,
     "likesMobile": 56,
     "dislikesMobile": 4,
     "likesDesktop": 28,
@@ -1771,7 +1786,7 @@
       "#daily",
       "#positive"
     ],
-    "views": 123,
+    "views": 125,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -1880,7 +1895,7 @@
       "#positive",
       "#daily"
     ],
-    "views": 259,
+    "views": 261,
     "likesMobile": 3,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2047,7 +2062,7 @@
   {
     "url": "https://www.example.com/",
     "name": "Example link",
-    "description": "Example link.",
+    "description": "Example link to test internet access and html rendering.",
     "tags": [
       "#beautiful",
       "#gorgeous"
@@ -2056,7 +2071,7 @@
     "likesMobile": 0,
     "dislikesMobile": 1000,
     "likesDesktop": 6,
-    "dislikesDesktop": 1000,
+    "dislikesDesktop": 0,
     "reviewStatus": 1
   },
   {
@@ -2164,7 +2179,7 @@
       "#daily",
       "#positive"
     ],
-    "views": 122,
+    "views": 123,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2447,6 +2462,21 @@
     "reviewStatus": 1
   },
   {
+    "url": "https://www.qwen.com/",
+    "name": "Qwen",
+    "description": "Chat with Qwen open weight models.",
+    "tags": [
+      "#ai",
+      "#free"
+    ],
+    "views": 0,
+    "likesMobile": 0,
+    "dislikesMobile": 0,
+    "likesDesktop": 0,
+    "dislikesDesktop": 0,
+    "reviewStatus": 0
+  },
+  {
     "url": "https://www.reddit.com/",
     "name": "reddit",
     "description": "Online forum which allows read only use on desktop without logging in.",
@@ -2474,7 +2504,7 @@
       "#beautiful",
       "#daily"
     ],
-    "views": 277,
+    "views": 278,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 4,
@@ -2490,7 +2520,7 @@
       "#journalism",
       "#daily"
     ],
-    "views": 40,
+    "views": 41,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2523,7 +2553,7 @@
       "#social",
       "#media"
     ],
-    "views": 329,
+    "views": 330,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2540,7 +2570,7 @@
       "#social",
       "#media"
     ],
-    "views": 306,
+    "views": 307,
     "likesMobile": 3,
     "dislikesMobile": 1,
     "likesDesktop": 2,
@@ -2602,7 +2632,7 @@
       "#video",
       "#positive"
     ],
-    "views": 141,
+    "views": 142,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2641,7 +2671,7 @@
       "#tiktok",
       "#videos"
     ],
-    "views": 173,
+    "views": 174,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2670,7 +2700,7 @@
       "#youtube",
       "#daily"
     ],
-    "views": 23,
+    "views": 24,
     "likesMobile": 1,
     "dislikesMobile": 0,
     "likesDesktop": 1,
@@ -2764,7 +2794,7 @@
       "#positive",
       "#daily"
     ],
-    "views": 54,
+    "views": 55,
     "likesMobile": 0,
     "dislikesMobile": 0,
     "likesDesktop": 3,
