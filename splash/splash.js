@@ -20,9 +20,8 @@
         '02-ikhlas.html',
         '03-falaq.html',
         '04-nas.html',
-        '05-kawthar.html',
+        '05-kafirun.html',
         '06-asr.html',
-        '07-kafirun.html',
     ];
 
     // Monday 04:00 local as the anchor
