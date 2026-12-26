@@ -79,7 +79,7 @@ const STATIC = {
                 "#positive",
                 "#learning"
             ],
-            "views": 117,
+            "views": 118,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -250,7 +250,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 192,
+            "views": 194,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -295,9 +295,10 @@ const STATIC = {
                 "#fun",
                 "#poetic",
                 "#daily",
+                "optional",
                 "#no-mobile"
             ],
-            "views": 207,
+            "views": 208,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 3,
@@ -796,7 +797,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 215,
+            "views": 216,
             "likesMobile": 2,
             "dislikesMobile": 1000,
             "likesDesktop": 1,
@@ -826,7 +827,7 @@ const STATIC = {
                 "#daily",
                 "#news"
             ],
-            "views": 224,
+            "views": 225,
             "likesMobile": 5,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -883,10 +884,10 @@ const STATIC = {
                 "#twitteralternative",
                 "#socialmedia"
             ],
-            "views": 216,
+            "views": 219,
             "likesMobile": 0,
             "dislikesMobile": 0,
-            "likesDesktop": 2,
+            "likesDesktop": 3,
             "dislikesDesktop": 0
         },
         {
@@ -1061,7 +1062,7 @@ const STATIC = {
                 "#palestine",
                 "#free"
             ],
-            "views": 177,
+            "views": 179,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1077,7 +1078,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 362,
+            "views": 364,
             "likesMobile": 4,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -1106,7 +1107,7 @@ const STATIC = {
                 "#daily",
                 "#social-media"
             ],
-            "views": 81,
+            "views": 84,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 2,
@@ -1264,7 +1265,7 @@ const STATIC = {
                 "#company",
                 "#rumors"
             ],
-            "views": 18,
+            "views": 22,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1279,7 +1280,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 167,
+            "views": 169,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1462,7 +1463,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 163,
+            "views": 164,
             "likesMobile": 3,
             "dislikesMobile": 1000,
             "likesDesktop": 3,
@@ -1519,7 +1520,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 510,
+            "views": 512,
             "likesMobile": 56,
             "dislikesMobile": 4,
             "likesDesktop": 28,
@@ -1533,7 +1534,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 125,
+            "views": 126,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1570,13 +1571,12 @@ const STATIC = {
             "url": "https://window-swap.com/",
             "description": "See the view from someone else's window around the world.",
             "tags": [
-                "#daily",
                 "#no-mobile",
                 "#positive",
                 "#curated",
                 "#sample"
             ],
-            "views": 107,
+            "views": 108,
             "likesMobile": 2,
             "dislikesMobile": 1000,
             "likesDesktop": 5,
@@ -1618,7 +1618,7 @@ const STATIC = {
                 "#curated",
                 "#sample"
             ],
-            "views": 379,
+            "views": 380,
             "likesMobile": 8,
             "dislikesMobile": 0,
             "likesDesktop": 6,
@@ -1635,7 +1635,7 @@ const STATIC = {
                 "#positive",
                 "#daily"
             ],
-            "views": 261,
+            "views": 263,
             "likesMobile": 3,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -1752,7 +1752,7 @@ const STATIC = {
                 "#new",
                 "#tech"
             ],
-            "views": 190,
+            "views": 191,
             "likesMobile": 0,
             "dislikesMobile": 1,
             "likesDesktop": 3,
@@ -1854,7 +1854,7 @@ const STATIC = {
                 "#daily",
                 "#positive"
             ],
-            "views": 123,
+            "views": 124,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2103,6 +2103,20 @@ const STATIC = {
             "dislikesDesktop": 1
         },
         {
+            "name": "Qwen",
+            "url": "https://www.qwen.com/",
+            "description": "Chat with Qwen open weight models.",
+            "tags": [
+                "#ai",
+                "#free"
+            ],
+            "views": 0,
+            "likesMobile": 0,
+            "dislikesMobile": 0,
+            "likesDesktop": 0,
+            "dislikesDesktop": 0
+        },
+        {
             "name": "reddit",
             "url": "https://www.reddit.com/",
             "description": "Online forum which allows read only use on desktop without logging in.",
@@ -2111,7 +2125,7 @@ const STATIC = {
                 "#no-mobile",
                 "#social-media"
             ],
-            "views": 69,
+            "views": 70,
             "likesMobile": 0,
             "dislikesMobile": 1000,
             "likesDesktop": 1,
@@ -2129,7 +2143,7 @@ const STATIC = {
                 "#beautiful",
                 "#daily"
             ],
-            "views": 278,
+            "views": 281,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -2144,7 +2158,7 @@ const STATIC = {
                 "#journalism",
                 "#daily"
             ],
-            "views": 41,
+            "views": 43,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2175,7 +2189,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 330,
+            "views": 332,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2191,7 +2205,7 @@ const STATIC = {
                 "#social",
                 "#media"
             ],
-            "views": 307,
+            "views": 309,
             "likesMobile": 3,
             "dislikesMobile": 1,
             "likesDesktop": 2,
@@ -2203,11 +2217,12 @@ const STATIC = {
             "description": "Find out what websites know about you.",
             "tags": [
                 "#daily",
+                "optional",
                 "#no-mobile",
                 "#learning",
                 "#positive"
             ],
-            "views": 41,
+            "views": 42,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2246,10 +2261,11 @@ const STATIC = {
             "description": "Video sharing social media platform. The main page has a non personalized recommendation algorithm feed which can be activated by moving to shorts and then back to the home page.",
             "tags": [
                 "#daily",
+                "optional",
                 "#video",
                 "#positive"
             ],
-            "views": 142,
+            "views": 143,
             "likesMobile": 1,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2270,7 +2286,7 @@ const STATIC = {
                 "#regular",
                 "#repeat"
             ],
-            "views": 145,
+            "views": 146,
             "likesMobile": 2,
             "dislikesMobile": 0,
             "likesDesktop": 4,
@@ -2286,7 +2302,7 @@ const STATIC = {
                 "#tiktok",
                 "#videos"
             ],
-            "views": 174,
+            "views": 176,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 1,
@@ -2313,10 +2329,10 @@ const STATIC = {
                 "#youtube",
                 "#daily"
             ],
-            "views": 24,
+            "views": 26,
             "likesMobile": 1,
             "dislikesMobile": 0,
-            "likesDesktop": 1,
+            "likesDesktop": 2,
             "dislikesDesktop": 0
         },
         {
@@ -2399,9 +2415,10 @@ const STATIC = {
             "description": "2 Rakat Complete Salah for Jumma with English translation.",
             "tags": [
                 "#positive",
-                "#daily"
+                "#daily",
+                "optional"
             ],
-            "views": 55,
+            "views": 57,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 3,
@@ -2430,21 +2447,6 @@ const STATIC = {
                 "#learning"
             ],
             "views": 0,
-            "likesMobile": 0,
-            "dislikesMobile": 0,
-            "likesDesktop": 0,
-            "dislikesDesktop": 0
-        },
-        {
-            "name": "2 Rakat Complete Salah in Real Time",
-            "url": "https://youtu.be/v2gx24YqI68?feature=shared",
-            "description": "2 rakat namaz for jumma farz.",
-            "tags": [
-                "#positive",
-                "#daily",
-                "#optional"
-            ],
-            "views": 16,
             "likesMobile": 0,
             "dislikesMobile": 0,
             "likesDesktop": 0,
